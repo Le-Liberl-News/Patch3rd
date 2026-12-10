@@ -215,11 +215,42 @@ def pointer_segments(data: bytes, table_offset: int) -> tuple[list[int], list[by
     return pointers, [data[pointer:limits[pointer]] for pointer in pointers]
 
 
-def compile_fish(core, data: bytes, entries: Iterable[dict]) -> bytes:
+FISH_COUNT = 26
+
+
+def compile_fish_notebook(core, data: bytes, table_offset: int, entries: Iterable[dict]) -> bytes:
+    """What precedes the fishing lines: one 60-byte record per fish, whose second word points to its description."""
+    fields_at = [12 + 60 * index for index in range(FISH_COUNT)]
+    pointers = [struct.unpack_from("<H", data, field)[0] for field in fields_at]
+    translations = by_external(entries)
+    if set(translations) != set(range(FISH_COUNT)):
+        raise ThirdLexiconError("Carnet de poissons : 26 descriptions attendues")
+    output = bytearray(data[:pointers[0]])
+    cursor = pointers[0]
+    for index, pointer in enumerate(pointers):
+        if pointer != cursor:
+            raise ThirdLexiconError("T_FISH : descriptions non contiguës")
+        cursor = data.index(b"\0", pointer) + 1
+        entry = translations[index].get("terme")
+        if entry is None:
+            raise ThirdLexiconError(f"Carnet de poissons : description {index} absente")
+        struct.pack_into("<H", output, fields_at[index], len(output))
+        output.extend(core.encode_game_text(translated(entry), b"\\n") + b"\0")
+    if cursor != table_offset:
+        raise ThirdLexiconError("T_FISH : fin des descriptions inattendue")
+    if len(output) > 0xFFFF:
+        raise ThirdLexiconError("T_FISH dépasse la limite u16")
+    struct.pack_into("<H", output, 8, len(output))
+    return bytes(output)
+
+
+def compile_fish(core, data: bytes, entries: Iterable[dict], notebook: Iterable[dict] | None = None) -> bytes:
     if len(data) < 10:
         raise ThirdLexiconError("T_FISH tronqué")
     table_offset = struct.unpack_from("<H", data, 8)[0]
     pointers, source = pointer_segments(data, table_offset)
+    # An export made before the platform had the notebook leaves it as in the game.
+    prefix = data[:table_offset] if notebook is None else compile_fish_notebook(core, data, table_offset, notebook)
     desired = list(source)
     for external, fields in by_external(entries).items():
         index = external - 2
@@ -232,7 +263,8 @@ def compile_fish(core, data: bytes, entries: Iterable[dict]) -> bytes:
         if trailing < 1:
             raise ThirdLexiconError(f"Poissons: terminateur absent à l'entrée {external}")
         desired[index] = encode_control_text(core, translated(entry)) + b"\0" * trailing
-    header = bytearray(data[:table_offset] + b"\0" * (len(desired) * 2))
+    table_offset = len(prefix)
+    header = bytearray(prefix + b"\0" * (len(desired) * 2))
     offsets: dict[bytes, int] = {}
     for index, value in enumerate(desired):
         offset = offsets.get(value)
@@ -546,7 +578,7 @@ def compile_all(core, base: Path, output: Path, document: dict) -> dict[str, obj
         "t_magic._dt": lambda data: compile_pair_table(core, data, sections["art-et-craft"], 28, embedded_ids=False, label="Art & Craft"),
         "t_cook2._dt": lambda data: compile_pair_table(core, data, sections["cuisine"], 42, embedded_ids=False, label="Cuisine"),
         "t_chain._dt": lambda data: compile_chain(core, data, sections["chain"]),
-        "t_fish._dt": lambda data: compile_fish(core, data, sections["poissons"]),
+        "t_fish._dt": lambda data: compile_fish(core, data, sections["poissons"], sections.get("carnet-poissons")),
         "t_town._dt": lambda data: compile_town(core, data, sections["lieux"]),
         "t_memo._dt": lambda data: compile_memo(core, data, sections["memo"]),
         "t_name._dt": lambda data: compile_names(core, data, sections["noms"]),
