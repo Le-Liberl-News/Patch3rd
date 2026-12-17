@@ -5,7 +5,7 @@
  },
  {
   "n": 2,
-  "fr": "C'est une statue d'un faucon blanc.\nAttendez... C'est pas... ?"
+  "fr": "C'est une statue d'un faucon blanc.\nAttendez... C'est pas... ?!"
  },
  {
   "n": 3,
@@ -25,11 +25,11 @@
  },
  {
   "n": 7,
-  "fr": "Eh bien, je ne peux pas prétendre bien connaître \nGrancel..."
+  "fr": "Eh bien...\nIl y a une chose que j'aimerais bien savoir."
  },
  {
   "n": 8,
-  "fr": "... Mais ceci n'est... pas sa porte centrale, n'est-ce \npas ?"
+  "fr": "Êtes-vous vraiment sûrs que ceci est la\nporte centrale de la ville de Grancel... ?"
  },
  {
   "n": 9,
@@ -37,7 +37,7 @@
  },
  {
   "n": 10,
-  "fr": "Merde !"
+  "fr": "!!!"
  },
  {
   "n": 11,
@@ -45,11 +45,11 @@
  },
  {
   "n": 12,
-  "fr": "Non, cela ne l'est pas !"
+  "fr": "Q-Qu'est-ce que cela signifie... ?"
  },
  {
   "n": 13,
-  "fr": "Ces soldats ne sont pas de l'Armée royale !"
+  "fr": "Q-Qui sont ces soldats en armure... ?!"
  },
  {
   "n": 14,
@@ -57,11 +57,11 @@
  },
  {
   "n": 15,
-  "fr": "Qu'est-il arrivé à la capitale lorsque j'étais absente ?"
+  "fr": "Qu'est-il arrivé à la capitale\nlorsque j'étais absente ?"
  },
  {
   "n": 16,
-  "fr": "Bordel, j'avais pas vu ça venir quand on est sortis \nde ce portail."
+  "fr": "On peut pas dire que je m'attendais\nà un truc comme ça..."
  },
  {
   "n": 17,
@@ -69,19 +69,19 @@
  },
  {
   "n": 18,
-  "fr": "... Soit Phantasma est maintenant capable d'influencer \nle monde extérieur."
+  "fr": "... Soit Phantasma est maintenant capable\nd'influencer le monde extérieur."
  },
  {
   "n": 19,
-  "fr": "Ugh... Mes excuses, mais je ne peux me tenir ici \nplus longtemps !"
+  "fr": "Ugh...\nMes excuses, Père Kevin, Sœur Ries !"
  },
  {
   "n": 20,
-  "fr": "Je dois aller vérifier l'état du château de Grancel !"
+  "fr": "Je dois aller vérifier l'état du\nchâteau de Grancel immédiatement !"
  },
  {
   "n": 21,
-  "fr": "Je me préoccupe des citoyens de cette ville, mais \npar-dessus tout, je m'inquiète de la sécurité de \nSa Majesté et de la princesse !"
+  "fr": "Je me préoccupe des citoyens de cette ville, mais \npar-dessus tout, je m'inquiète de la sécurité de \nSa Majesté et de Son Altesse !"
  },
  {
   "n": 22,
@@ -89,7 +89,7 @@
  },
  {
   "n": 23,
-  "fr": "Aussi forte que vous soyez, y aller seule est pas \nmalin."
+  "fr": "Aussi forte que vous soyez, Julia,\ny aller seule est pas malin."
  },
  {
   "n": 24,
@@ -97,11 +97,11 @@
  },
  {
   "n": 25,
-  "fr": "Paniquer est la pire chose que vous puissiez faire \nen cet instant."
+  "fr": "... Vous ne devez pas céder à la panique."
  },
  {
   "n": 26,
-  "fr": "C'est dans les situations hors du commun comme \ncelle-ci que la prudence et la réflexion sont vos \nplus précieuses alliées."
+  "fr": "C'est dans les situations hors du commun\ncomme celle-ci que la prudence et la réflexion\nsont vos plus précieuses alliées."
  },
  {
   "n": 27,
@@ -109,11 +109,11 @@
  },
  {
   "n": 28,
-  "fr": "Vous avez tout à fait raison, bien sûr. Je comprends."
+  "fr": "Vous avez tout à fait raison, bien sûr.\nJe comprends."
  },
  {
   "n": 29,
-  "fr": "Alors va pour le château. On devrait essayer \nd'investiguer la ville en chemin, aussi."
+  "fr": "Alors va pour le château. On devrait essayer \nde fouiller la ville en chemin, aussi."
  },
  {
   "n": 30,

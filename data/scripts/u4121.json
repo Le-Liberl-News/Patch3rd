@@ -5,19 +5,19 @@
  },
  {
   "n": 2,
-  "fr": "Je ne pense pas que quiconque soit ici."
+  "fr": "... Il semblerait qu'il n'y ait personne ici."
  },
  {
   "n": 3,
-  "fr": "J'avais faiblement espéré que si, mais j'aurais dû \nsavoir que ce ne serait pas le cas."
+  "fr": "J'avais quand même un petit espoir\nqu'il en eut été autrement..."
  },
  {
   "n": 4,
-  "fr": "L'assistance de la Guilde aurait été d'une immense \naide dans une telle situation, également... "
+  "fr": "L'assistance de la Guilde aurait également été\nd'une grande aide dans une telle situation..."
  },
  {
   "n": 5,
-  "fr": "Je vais aller jeter un œil au téléphone !"
+  "fr": "J-Je vais aller jeter un œil au téléphone !"
  },
  {
   "n": 6,
@@ -33,7 +33,7 @@
  },
  {
   "n": 9,
-  "fr": "Le téléphone est techniquement en état de marche, \nmais je n'arrive pas à joindre qui que ce soit."
+  "fr": "Le téléphone fonctionne correctement, \nmais je n'arrive pas à joindre qui que ce soit."
  },
  {
   "n": 10,
@@ -45,7 +45,7 @@
  },
  {
   "n": 12,
-  "fr": "Ce n'est pas bon... Je n'arrive pas à les joindre, eux \nnon plus."
+  "fr": "Ce n'est pas bon...\nJe n'arrive pas à les joindre, eux non plus."
  },
  {
   "n": 13,
@@ -53,15 +53,15 @@
  },
  {
   "n": 14,
-  "fr": "J'imagine que tu obtiendrais le même résultat peu \nimporte où tu essaierais d'appeler."
+  "fr": "Il est judicieux d'assumer que nous obtiendrons\nle même résultat peu importe où nous essayons\nd'appeler."
  },
  {
   "n": 15,
-  "fr": "Probablement, ouais..."
+  "fr": "Ouais, c'est sûr..."
  },
  {
   "n": 16,
-  "fr": "Bon, c'est pas l'idéal, mais on dirait qu'on est tout \nseuls."
+  "fr": "Bon, c'est pas l'idéal, mais on dirait qu'on va\ndevoir se débrouiller tout seuls."
  },
  {
   "n": 17,
@@ -81,7 +81,7 @@
  },
  {
   "n": 21,
-  "fr": "{color 5}#40WAmenez-moi la fille qui aime pêcher.\n\n#500W \n#40W\nÀ ce moment seulement s'ouvrira la Porte...{color 0}"
+  "fr": "{color 5}#40WAmenez-moi la fille qui adore pêcher.\n\n#500W \n#40W\nÀ ce moment seulement s'ouvrira la Porte...{color 0}"
  },
  {
   "n": 22,

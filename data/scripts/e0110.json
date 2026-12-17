@@ -101,7 +101,7 @@
  },
  {
   "n": 26,
-  "fr": "Gah ha ha, tu l'as dit."
+  "fr": "Bwa ha ha, tu l'as dit."
  },
  {
   "n": 27,
@@ -261,15 +261,15 @@
  },
  {
   "n": 66,
-  "fr": "C'est vrai qu'il est dans l'Empire\nen ce moment."
+  "fr": "C'est vrai qu'ils sont dans l'Empire\nen ce moment."
  },
  {
   "n": 67,
-  "fr": "Je me demande ce qu'il fabrique en\nce moment."
+  "fr": "Je me demande ce qu'ils y fabriquent."
  },
  {
   "n": 68,
-  "fr": "Ouais, on aimerait bien savoir où il est."
+  "fr": "Ouais, on aimerait bien savoir où\nils sont."
  },
  {
   "n": 69,
@@ -277,7 +277,7 @@
  },
  {
   "n": 70,
-  "fr": "OK, tant qu'il va bien..."
+  "fr": "OK, tant qu'ils vont bien..."
  },
  {
   "n": 71,
@@ -589,7 +589,7 @@
  },
  {
   "n": 148,
-  "fr": "On doit absolument protéger notre\ncargaison !\nMettez les gaz, faut qu'on les sème !"
+  "fr": "On doit absolument protéger notre\ncargaison !\nMets les gaz, faut qu'on les sème !"
  },
  {
   "n": 149,
@@ -712,12 +712,64 @@
   "fr": "Ouais, on dirait qu'il est tombé\ndans le lac Valleria."
  },
  {
+  "n": 179,
+  "fr": "Pas besoin de s'inquiéter pour lui."
+ },
+ {
+  "n": 180,
+  "fr": "Ouais, et les autres types de la Société\nont pris la fuite, eux aussi."
+ },
+ {
+  "n": 181,
+  "fr": "Bien joué, Josette !"
+ },
+ {
+  "n": 182,
+  "fr": "C'est nous qui nous serions retrouvés\ndans le lac si tu avais pas aussi bien\ngéré."
+ },
+ {
+  "n": 183,
+  "fr": "Ouais, on te doit une fière chandelle."
+ },
+ {
+  "n": 184,
+  "fr": "Hi hi, pas la peine d'en rajouter,\nvous deux."
+ },
+ {
+  "n": 185,
+  "fr": "Te connaissant, Kyle, tu aurais quand\nmême été capable de les semer."
+ },
+ {
+  "n": 186,
+  "fr": "Et puis, c'est surtout parce qu'on\navait Don aux commandes..."
+ },
+ {
   "n": 187,
   "fr": "... Oh."
  },
  {
+  "n": 188,
+  "fr": "Q-Quoi encore, Josette ?!"
+ },
+ {
+  "n": 189,
+  "fr": "... Ah, c'est vrai."
+ },
+ {
   "n": 190,
   "fr": "Hein ?"
+ },
+ {
+  "n": 191,
+  "fr": "Sérieux, j'arrive pas à croire que\nvous soyez encore bloqués là-dessus,\ntous les deux."
+ },
+ {
+  "n": 192,
+  "fr": "Pfiou, vous devriez apprendre à être\nplus honnêtes avec vous-mêmes."
+ },
+ {
+  "n": 193,
+  "fr": "Allez, Josette.\nSi tu as quelque chose à lui dire,\ndis-le."
  },
  {
   "n": 194,
@@ -728,11 +780,339 @@
   "fr": "......"
  },
  {
+  "n": 196,
+  "fr": "... Désolée, Don."
+ },
+ {
+  "n": 197,
+  "fr": "J-Josette...\nTu vas me pardonner ?"
+ },
+ {
+  "n": 198,
+  "fr": "Je sais pas si je le mérite vraiment..."
+ },
+ {
+  "n": 199,
+  "fr": "H-Hé, c'est bon...\nJe suis désolée, je t'ai dit."
+ },
+ {
+  "n": 200,
+  "fr": "J'ai pas besoin de me répéter."
+ },
+ {
+  "n": 201,
+  "fr": "Waaaaaaaaah !"
+ },
+ {
+  "n": 202,
+  "fr": "D-Don ?"
+ },
+ {
+  "n": 203,
+  "fr": "... Qu'est-ce que j'en ai, de la chance !"
+ },
+ {
+  "n": 204,
+  "fr": "C'est pas tout le monde qui a une\npetite sœur comme la mienne !"
+ },
+ {
+  "n": 205,
+  "fr": "Waaaaaaaaah !"
+ },
+ {
+  "n": 206,
+  "fr": "A-Arrête ça, Don.\nTout le monde t'entend, tu sais."
+ },
+ {
+  "n": 207,
+  "fr": "D-D'accord..."
+ },
+ {
+  "n": 208,
+  "fr": "Toi aussi, Kyle.\nJe t'ai causé bien des soucis."
+ },
+ {
+  "n": 209,
+  "fr": "... Et merci."
+ },
+ {
+  "n": 210,
+  "fr": "T'embête pas, Josette.\nJ'ai pas fait grand-chose, après tout."
+ },
+ {
+  "n": 211,
+  "fr": "V-Vous êtes là, Mademoiselle ?"
+ },
+ {
+  "n": 212,
+  "fr": "Rosco... ?\nIl y a un problème ?"
+ },
+ {
+  "n": 213,
+  "fr": "Non, c'est juste que j'avais remarqué\nquelque chose alors qu'on était\nen train de protéger la cargaison."
+ },
+ {
+  "n": 214,
+  "fr": "J'avais trouvé cette enveloppe par terre,\ndans la cale."
+ },
+ {
+  "n": 215,
+  "fr": "Je me demandais ce que ça pouvait être..."
+ },
+ {
+  "n": 216,
+  "fr": "Attends..."
+ },
+ {
+  "n": 217,
+  "fr": "Ça serait pas..."
+ },
+ {
+  "n": 218,
+  "fr": "Ha ha, on dirait qu'elle a pas été\nenvoyée au client, finalement."
+ },
+ {
+  "n": 219,
+  "fr": "Haa, décidément, quel maladroit je fais..."
+ },
+ {
+  "n": 220,
+  "fr": "B-Bref, tenez..."
+ },
+ {
+  "n": 221,
+  "fr": "{color 5}Rosco lui remet l'enveloppe."
+ },
+ {
+  "n": 222,
+  "fr": "Elle vient de l'Empire... C'est bien\ncelle-là."
+ },
+ {
+  "n": 223,
+  "fr": "I-Il y a un problème ?"
+ },
+ {
+  "n": 224,
+  "fr": "Non, t'en fais pas, le problème est\nrésolu."
+ },
+ {
+  "n": 225,
+  "fr": "Merci de me l'avoir apportée."
+ },
+ {
+  "n": 226,
+  "fr": "Mais non, voyons.\nC'est tout naturel, ça, hé hé."
+ },
+ {
+  "n": 227,
+  "fr": "Bien, faut que je me remette au boulot."
+ },
+ {
+  "n": 228,
+  "fr": "Pfiou... Au moins, on a pu retrouver\ncette lettre."
+ },
+ {
+  "n": 229,
+  "fr": "Alors, elle dit quoi, cette lettre ?"
+ },
+ {
+  "n": 230,
+  "fr": "Euhhh, voyons voir..."
+ },
+ {
+  "n": 231,
+  "fr": "... Apparemment, ils ont prévu de\nquitter l'Empire très bientôt."
+ },
+ {
+  "n": 232,
+  "fr": "Ils recherchent quelqu'un, qu'il dit."
+ },
+ {
+  "n": 233,
+  "fr": "Ah ouais...\nJe me demande où ils veulent se\nrendre."
+ },
+ {
+  "n": 234,
+  "fr": "... Hé, Josette."
+ },
+ {
+  "n": 235,
+  "fr": "Il a pas un petit message pour toi ?"
+ },
+ {
   "n": 236,
   "fr": "O-Ouais..."
  },
  {
+  "n": 237,
+  "fr": "Tout ce qu'il me dit, c'est de pas me\nsurmener et de prendre soin de moi."
+ },
+ {
+  "n": 238,
+  "fr": "Ha ha, subtil mais attentionné.\nC'est tout lui, ça."
+ },
+ {
+  "n": 239,
+  "fr": "Ah, il y a une dernière chose..."
+ },
+ {
+  "n": 240,
+  "fr": "Ah bon... ?"
+ },
+ {
+  "n": 241,
+  "fr": "... Ça vient de cette nunuche."
+ },
+ {
+  "n": 242,
+  "fr": "« C'est bien beau de travailler dur,\nmais ça sert à rien si tu ruines ta santé... »"
+ },
+ {
+  "n": 243,
+  "fr": "Hmph, qu'elle se mêle de ses affaires !"
+ },
+ {
+  "n": 244,
+  "fr": "Ha ha, ça lui ressemble bien d'écrire\nce genre de choses."
+ },
+ {
+  "n": 245,
+  "fr": "Bwa ha ha, c'est quand même gentil\nde leur part de prendre la peine\nde nous écrire."
+ },
+ {
+  "n": 246,
+  "fr": "... Bon, assez bavardé, il est temps\nqu'on retourne bosser."
+ },
+ {
+  "n": 247,
+  "fr": "C'est vrai... On peut pas se permettre\nde se la couler douce."
+ },
+ {
+  "n": 248,
+  "fr": "Hé hé... On y va, frangin ?"
+ },
+ {
+  "n": 249,
+  "fr": "Ouais, faut qu'on rattrape le temps\nqu'on a perdu."
+ },
+ {
+  "n": 250,
+  "fr": "Monte la poussée à 90 %--\nEt monte la vitesse à 2 000 selges\npar heure."
+ },
+ {
+  "n": 251,
+  "fr": "Ouais, monsieur !"
+ },
+ {
+  "n": 252,
+  "fr": "Ah, mais c'est... !"
+ },
+ {
+  "n": 253,
+  "fr": "Difficile de voir d'ici, mais j'ai\nl'impression qu'il s'agit d'une\npierre-sceau."
+ },
+ {
+  "n": 254,
+  "fr": "... Est-ce que je devrais la récupérer ?"
+ },
+ {
+  "n": 255,
+  "fr": "Non, vaut mieux que ce soit moi\nqui m'y colle."
+ },
+ {
+  "n": 256,
+  "fr": "Attendez-moi ici, les gars."
+ },
+ {
+  "n": 257,
+  "fr": "{item item[853]}{color 0} trouvée."
+ },
+ {
+  "n": 258,
+  "fr": "Oh...\nAlors c'est à cela que ressemble\nune pierre-sceau."
+ },
+ {
+  "n": 259,
+  "fr": "Hum...\nC'était donc une autre pierre-sceau."
+ },
+ {
+  "n": 260,
+  "fr": "Le fait qu'elle soit sur cet aéronef...\nEst-ce que ça veut dire que... ?"
+ },
+ {
+  "n": 261,
+  "fr": "Si elle était à bord de cet aéronef,\ncela voudrait dire que..."
+ },
+ {
+  "n": 262,
+  "fr": "... C'est pas tout ça, mais on ferait\nmieux de retourner à la base."
+ },
+ {
+  "n": 263,
+  "fr": "Il devrait y avoir du changement en\nville lorsqu'on l'aura libérée."
+ },
+ {
+  "n": 264,
+  "fr": "Oui, cela me paraît sage."
+ },
+ {
+  "n": 265,
+  "fr": "{color 5}Tita a essayé d'activer l'appareil..."
+ },
+ {
+  "n": 266,
+  "fr": "{color 5}... mais rien ne se passe."
+ },
+ {
   "n": 267,
   "fr": "......"
+ },
+ {
+  "n": 268,
+  "fr": "... Ça ne marche pas.\nLa clé de démarrage a beau fonctionner,\nle moteur orbal ne veut pas démarrer..."
+ },
+ {
+  "n": 269,
+  "fr": "Hmm... On est donc dans la même galère\nque pour l'Arseille."
+ },
+ {
+  "n": 270,
+  "fr": "... Il semblerait que nous n'ayons pas\nd'autre option que d'abandonner\npour l'instant."
+ },
+ {
+  "n": 271,
+  "fr": "{color 5}Mueller a essayé d'activer l'appareil..."
+ },
+ {
+  "n": 272,
+  "fr": "{color 5}... mais rien ne se passe."
+ },
+ {
+  "n": 273,
+  "fr": "... Aucune réponse de la part du\nmoteur orbal."
+ },
+ {
+  "n": 274,
+  "fr": "Pourtant, à vue d'œil, la clé de démarrage\nfonctionne correctement."
+ },
+ {
+  "n": 275,
+  "fr": "Je vois... La situation est donc\nsimilaire à celle de l'Arseille."
+ },
+ {
+  "n": 276,
+  "fr": "Mouais, je me doutais que ça allait\nse passer comme ça."
+ },
+ {
+  "n": 277,
+  "fr": "... Il semblerait que nous n'ayons pas\nd'autre option que d'abandonner\npour l'instant."
+ },
+ {
+  "n": 278,
+  "fr": "{color 5}L'appareil est activé, mais rien ne se passe."
+ },
+ {
+  "n": 279,
+  "fr": "{color 5}Le moteur orbal semble ne pas fonctionner."
  }
 ]

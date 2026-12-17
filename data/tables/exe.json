@@ -227,7 +227,7 @@
  {
   "cle": "0x22A22C",
   "type": "exe",
-  "fr": "IMMUNITZ"
+  "fr": "IMMUNITÉ"
  },
  {
   "cle": "0x22A234",
@@ -312,12 +312,12 @@
  {
   "cle": "0x22A2E0",
   "type": "exe",
-  "fr": "ALTZR BLOQUZE"
+  "fr": "ALTÉR BLOQUÉE"
  },
  {
   "cle": "0x22A444",
   "type": "exe",
-  "fr": "BLOQUZ"
+  "fr": "BLOQUÉ"
  },
  {
   "cle": "0x22A44C",
@@ -1927,7 +1927,7 @@
  {
   "cle": "0x23FC9C",
   "type": "exe",
-  "fr": "Deséquiper"
+  "fr": "Déséquiper"
  },
  {
   "cle": "0x23FE50",
@@ -2247,7 +2247,7 @@
  {
   "cle": "0x241A08",
   "type": "exe",
-  "fr": "[Estelle] Flexible en combat grâce à son orbement sans restriction d'élement."
+  "fr": "[Estelle] Flexible en combat grâce à son orbement sans restriction d'élément."
  },
  {
   "cle": "0x241B98",
@@ -2262,7 +2262,7 @@
  {
   "cle": "0x241CD8",
   "type": "exe",
-  "fr": "[Agate] Combattant de front aux attaques devastatrices et variées."
+  "fr": "[Agate] Combattant de front aux attaques dévastatrices et variées."
  },
  {
   "cle": "0x241E10",

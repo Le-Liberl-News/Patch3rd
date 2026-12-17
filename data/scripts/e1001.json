@@ -1,15 +1,239 @@
 [
  {
+  "n": 1,
+  "fr": "... Bien le bonjour à vous.\nC'est un plaisir de vous revoir."
+ },
+ {
+  "n": 2,
+  "fr": "Bien, souhaitez-vous nous tenir compagnie\nce soir encore ?"
+ },
+ {
+  "n": 3,
+  "fr": "... Oh, on dirait que vous êtes en\npossession d'une « Qualification\nsecrète »."
+ },
+ {
+  "n": 4,
+  "fr": "Hmm... Pourriez-vous me la remettre,\ns'il vous plaît ?"
+ },
+ {
+  "n": 5,
+  "fr": "{color 5}La {item[829]}{color 5} a été remise."
+ },
+ {
   "n": 6,
-  "fr": "Merci."
+  "fr": "... Merci beaucoup."
+ },
+ {
+  "n": 7,
+  "fr": "Vous pouvez dès à présent participer\nau tournoi de catégorie « Cauchemar »."
+ },
+ {
+  "n": 8,
+  "fr": "Bien, à quel tournoi souhaitez-vous\nparticiper à présent ?"
+ },
+ {
+  "n": 9,
+  "fr": "... Oh, on dirait que vous êtes en\npossession d'une « Qualification\nsecrète »."
+ },
+ {
+  "n": 10,
+  "fr": "Hmm... Pourriez-vous me la remettre,\ns'il vous plaît ?"
+ },
+ {
+  "n": 11,
+  "fr": "{color 5}La {item[829]}{color 5} a été remise."
  },
  {
   "n": 12,
-  "fr": "Merci."
+  "fr": "... Merci beaucoup."
+ },
+ {
+  "n": 13,
+  "fr": "Vous pouvez dès à présent participer\nau tournoi de catégorie « Difficile »."
+ },
+ {
+  "n": 14,
+  "fr": "Bien, à quel tournoi souhaitez-vous\nparticiper à présent ?"
+ },
+ {
+  "n": 15,
+  "fr": "... Oh, je vois de nouvelles têtes.\nBienvenue à vous."
+ },
+ {
+  "n": 16,
+  "fr": "Maintenant que vous êtes ici, laissez-moi\nvous guider vers un lieu où s'affrontent\nnombre de valeureux guerriers..."
+ },
+ {
+  "n": 17,
+  "fr": "C'est pourquoi nous avons préparé\nun évènement spécial taillé sur mesure\nrien que pour vous."
+ },
+ {
+  "n": 18,
+  "fr": "L'évènement en question est un\ntournoi clandestin d'arts martiaux,\nen quelque sorte."
+ },
+ {
+  "n": 19,
+  "fr": "Les règles sont simples :\nQuatre d'entre vous formeront une\néquipe participant au tournoi."
+ },
+ {
+  "n": 20,
+  "fr": "Tout ce que vous aurez à faire sera de\ndisputer trois combats sans interruption\ncontre nos équipes d'élite..."
+ },
+ {
+  "n": 21,
+  "fr": "Pour ce qui est des détails, vous\nsaurez tout une fois que vous\nserez inscrit."
+ },
+ {
+  "n": 22,
+  "fr": "... Qu'en dites-vous ?\nNous tiendrez-vous compagnie\npendant quelque temps ?"
+ },
+ {
+  "n": 23,
+  "fr": "{0x18}{color 5}Participer au tournoi ?"
+ },
+ {
+  "n": 24,
+  "fr": "[Participer]"
  },
  {
   "n": 25,
   "fr": "[Quitter]"
+ },
+ {
+  "n": 26,
+  "fr": "Ah bon... ?\nVoilà qui est vraiment dommage."
+ },
+ {
+  "n": 27,
+  "fr": "Dans ce cas, nous attendons avec\nimpatience votre prochaine visite..."
+ },
+ {
+  "n": 28,
+  "fr": "★ [Catégorie « Normal »]"
+ },
+ {
+  "n": 29,
+  "fr": "★ [Catégorie « Difficile »]"
+ },
+ {
+  "n": 30,
+  "fr": "★ [Catégorie « Cauchemar »]"
+ },
+ {
+  "n": 31,
+  "fr": "Ha ha, qu'il en soit ainsi."
+ },
+ {
+  "n": 32,
+  "fr": "Bien, commençons sans plus tarder.\nVeuillez me suivre."
+ },
+ {
+  "n": 33,
+  "fr": "Ha ha, qu'il en soit ainsi."
+ },
+ {
+  "n": 34,
+  "fr": "Bien, commençons sans plus tarder.\nVeuillez me suivre."
+ },
+ {
+  "n": 35,
+  "fr": "Ha ha, qu'il en soit ainsi."
+ },
+ {
+  "n": 36,
+  "fr": "Bien, commençons sans plus tarder.\nVeuillez me suivre."
+ },
+ {
+  "n": 37,
+  "fr": "★ [Catégorie « Normal »]"
+ },
+ {
+  "n": 38,
+  "fr": "★ [Catégorie « Difficile »]"
+ },
+ {
+  "n": 39,
+  "fr": "★ [Catégorie « Cauchemar »]"
+ },
+ {
+  "n": 40,
+  "fr": "Ha ha, qu'il en soit ainsi."
+ },
+ {
+  "n": 41,
+  "fr": "Bien, commençons sans plus tarder.\nVeuillez me suivre."
+ },
+ {
+  "n": 42,
+  "fr": "Ha ha, qu'il en soit ainsi."
+ },
+ {
+  "n": 43,
+  "fr": "Bien, commençons sans plus tarder.\nVeuillez me suivre."
+ },
+ {
+  "n": 44,
+  "fr": "Ha ha, qu'il en soit ainsi."
+ },
+ {
+  "n": 45,
+  "fr": "Bien, commençons sans plus tarder.\nVeuillez me suivre."
+ },
+ {
+  "n": 46,
+  "fr": "★ [Catégorie « Normal »]"
+ },
+ {
+  "n": 47,
+  "fr": "★ [Catégorie « Difficile »]"
+ },
+ {
+  "n": 48,
+  "fr": "Ha ha, qu'il en soit ainsi."
+ },
+ {
+  "n": 49,
+  "fr": "Bien, commençons sans plus tarder.\nVeuillez me suivre."
+ },
+ {
+  "n": 50,
+  "fr": "Ha ha, qu'il en soit ainsi."
+ },
+ {
+  "n": 51,
+  "fr": "Bien, commençons sans plus tarder.\nVeuillez me suivre."
+ },
+ {
+  "n": 52,
+  "fr": "★ [Catégorie « Normal »]"
+ },
+ {
+  "n": 53,
+  "fr": "★ [Catégorie « Difficile »]"
+ },
+ {
+  "n": 54,
+  "fr": "Ha ha, qu'il en soit ainsi."
+ },
+ {
+  "n": 55,
+  "fr": "Bien, commençons sans plus tarder.\nVeuillez me suivre."
+ },
+ {
+  "n": 56,
+  "fr": "Ha ha, qu'il en soit ainsi."
+ },
+ {
+  "n": 57,
+  "fr": "Bien, commençons sans plus tarder.\nVeuillez me suivre."
+ },
+ {
+  "n": 58,
+  "fr": "Ha ha, qu'il en soit ainsi."
+ },
+ {
+  "n": 59,
+  "fr": "Bien, commençons sans plus tarder.\nVeuillez me suivre."
  },
  {
   "n": 60,
@@ -48,11 +272,783 @@
   "fr": "[Quitter]"
  },
  {
+  "n": 69,
+  "fr": "Voici le moment que vous attendiez tous !"
+ },
+ {
+  "n": 70,
+  "fr": "Ce soir, quatre combattants viennent\nparticiper au tournoi de catégorie\nNormal !"
+ },
+ {
+  "n": 71,
+  "fr": "Sans plus attendre, passons aux présentations !!"
+ },
+ {
+  "n": 72,
+  "fr": "Voici le moment que vous attendiez tous !"
+ },
+ {
+  "n": 73,
+  "fr": "Ce soir, quatre combattants viennent\nparticiper au tournoi de catégorie\nDifficile !"
+ },
+ {
+  "n": 74,
+  "fr": "Sans plus attendre, passons aux présentations !!"
+ },
+ {
+  "n": 75,
+  "fr": "Voici le moment que vous attendiez tous !"
+ },
+ {
+  "n": 76,
+  "fr": "Ce soir, quatre combattants viennent\nparticiper au tournoi de catégorie\nCauchemar !"
+ },
+ {
+  "n": 77,
+  "fr": "Sans plus attendre, passons aux présentations !!"
+ },
+ {
+  "n": 78,
+  "fr": "Face à eux, dans le coin rouge,\nnous avons la mystérieuse équipe des\nHommes en noir !"
+ },
+ {
+  "n": 79,
+  "fr": "Face à eux, dans le coin rouge,\nnous avons la mystérieuse équipe des\nJaegers en noir !"
+ },
+ {
+  "n": 80,
+  "fr": "Face à eux, dans le coin rouge, nous\navons un serviteur vétéran protégeant\nle duc et son équipe : Toujours actifs !"
+ },
+ {
+  "n": 81,
+  "fr": "Tenez-vous prêts, la première manche\nest sur le point de commencer !!"
+ },
+ {
+  "n": 82,
+  "fr": "Que les deux équipes préparent leurs\narmes et se mettent en position !"
+ },
+ {
+  "n": 83,
+  "fr": "Prêts..."
+ },
+ {
+  "n": 84,
+  "fr": "COMBATTEZ !!"
+ },
+ {
+  "n": 85,
+  "fr": "Bien, continuez sur cette lancée !"
+ },
+ {
+  "n": 86,
+  "fr": "Passons à la deuxième manche !\nEt voici l'équipe qu'ils devront\naffronter !!"
+ },
+ {
+  "n": 87,
+  "fr": "Face à eux, dans le coin rouge, nous\navons une horde mignonne et douce au\ntoucher : l'équipe des Moutons simiesques !"
+ },
+ {
+  "n": 88,
+  "fr": "Face à eux, dans le coin rouge, nous\navons la dernière invention des Treize\nAteliers : l'équipe Reingold !"
+ },
+ {
+  "n": 89,
+  "fr": "Face à eux, dans le coin rouge, un\nchar redoutable fait son retour :\nVoici l'Orgueille Mk. II !"
+ },
+ {
+  "n": 90,
+  "fr": "Que les deux équipes préparent leurs\narmes et se mettent en position !"
+ },
+ {
+  "n": 91,
+  "fr": "Prêts..."
+ },
+ {
+  "n": 92,
+  "fr": "COMBATTEZ !!"
+ },
+ {
+  "n": 93,
+  "fr": "Bien, continuez sur cette lancée !"
+ },
+ {
+  "n": 94,
+  "fr": "Passons à la troisième manche !\nVoici l'équipe qu'ils devront\naffronter !!"
+ },
+ {
+  "n": 95,
+  "fr": "Face à eux, dans le coin rouge, nous\navons une paire de pratiquants du Taito :\nKilika et Walter !"
+ },
+ {
+  "n": 96,
+  "fr": "Que les deux équipes préparent leurs\narmes et se mettent en position !"
+ },
+ {
+  "n": 97,
+  "fr": "Prêts..."
+ },
+ {
+  "n": 98,
+  "fr": "COMBATTEZ !!"
+ },
+ {
+  "n": 99,
+  "fr": "Le moment de la finale est enfin arrivé !"
+ },
+ {
+  "n": 100,
+  "fr": "Est-ce que nos participants arriveront\nà remporter la victoire ?!"
+ },
+ {
+  "n": 101,
+  "fr": "Présentons sans plus attendre la dernière\néquipe qu'ils affronteront ce soir !"
+ },
+ {
+  "n": 102,
+  "fr": "Face à eux, dans le coin rouge, nous\navons des soldats d'Ouroboros.\nVoici Gilbert et ses archaïsmes !"
+ },
+ {
+  "n": 103,
+  "fr": "Face à eux, dans le coin rouge...\nNe serait-ce pas un dragon antique ?!\nVoici l'équipe du Bébé dragon !"
+ },
+ {
+  "n": 104,
+  "fr": "Face à eux, dans le coin rouge, le\nduo le plus dangereux de l'histoire :\nCassius et Loewe !"
+ },
+ {
+  "n": 105,
+  "fr": "Que les deux équipes préparent leurs\narmes et se mettent en position !"
+ },
+ {
+  "n": 106,
+  "fr": "Prêts..."
+ },
+ {
+  "n": 107,
+  "fr": "COMBATTEZ !!"
+ },
+ {
+  "n": 108,
+  "fr": "Le match est terminé !!\nLa victoire revient aux Hommes en noir !"
+ },
+ {
+  "n": 109,
+  "fr": "... Oh, quel dommage.\nNos participants ont été éliminés\ndès la première manche !"
+ },
+ {
+  "n": 110,
+  "fr": "Le match est terminé !!\nLa victoire revient aux Moutons\nsimiesques !"
+ },
+ {
+  "n": 111,
+  "fr": "... Oh, quel dommage.\nNos participants ont été éliminés\ndans le deuxième tour !"
+ },
+ {
+  "n": 112,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe de Gilbert !"
+ },
+ {
+  "n": 113,
+  "fr": "... Oh, quel dommage.\nNos participants ont été éliminés\ndans la finale !"
+ },
+ {
+  "n": 114,
+  "fr": "Le match est terminé !!\nLa victoire revient aux Jaegers en noir !"
+ },
+ {
+  "n": 115,
+  "fr": "... Oh, quel dommage.\nNos participants ont été éliminés\ndès la première manche !"
+ },
+ {
+  "n": 116,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe Reingold !"
+ },
+ {
+  "n": 117,
+  "fr": "... Oh, quel dommage.\nNos participants ont été éliminés\ndans le deuxième tour !"
+ },
+ {
+  "n": 118,
+  "fr": "Le match est terminé !!\nLa victoire revient au Bébé dragon !"
+ },
+ {
+  "n": 119,
+  "fr": "... Oh, quel dommage.\nNos participants ont été éliminés\ndans la finale !"
+ },
+ {
+  "n": 120,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe\nToujours actifs !"
+ },
+ {
+  "n": 121,
+  "fr": "... Oh, quel dommage.\nNos participants ont été éliminés\ndès la première manche !"
+ },
+ {
+  "n": 122,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'Orgueille Mk. II !"
+ },
+ {
+  "n": 123,
+  "fr": "... Oh, quel dommage.\nNos participants ont été éliminés\ndans le deuxième tour !"
+ },
+ {
+  "n": 124,
+  "fr": "Le match est terminé !!\nLa victoire revient à Kilika et Walter !"
+ },
+ {
+  "n": 125,
+  "fr": "... Oh, quel dommage.\nNos participants ont été éliminés\ndans le troisième tour !"
+ },
+ {
+  "n": 126,
+  "fr": "Le match est terminé !!\nLa victoire revient à Cassius et Loewe !"
+ },
+ {
+  "n": 127,
+  "fr": "... Oh, quel dommage.\nNos participants ont été éliminés\ndans la finale !"
+ },
+ {
+  "n": 128,
+  "fr": "... Ainsi, c'est tout ce dont vous étiez\ncapables."
+ },
+ {
+  "n": 129,
+  "fr": "Pour être honnête, j'en attendais un peu\nplus de votre part..."
+ },
+ {
+  "n": 130,
+  "fr": "Eh bien, qu'il en soit ainsi...\nNous attendons avec impatience\nvotre prochaine visite."
+ },
+ {
+  "n": 131,
+  "fr": "Hmm, que c'est dommage..."
+ },
+ {
+  "n": 132,
+  "fr": "Pour être honnête, j'en attendais un peu\nplus de votre part..."
+ },
+ {
+  "n": 133,
+  "fr": "Eh bien, qu'il en soit ainsi...\nNous attendons avec impatience\nvotre prochaine visite."
+ },
+ {
+  "n": 134,
+  "fr": "Ahh, c'est vraiment dommage...\nVous étiez si proches de la victoire..."
+ },
+ {
+  "n": 135,
+  "fr": "Cependant, je vous crois en mesure\nde pouvoir remporter ce match\nla prochaine fois."
+ },
+ {
+  "n": 136,
+  "fr": "Nous attendons avec impatience\nvotre prochaine visite."
+ },
+ {
+  "n": 137,
+  "fr": "Toutes mes félicitations."
+ },
+ {
+  "n": 138,
+  "fr": "Ma foi, vous nous avez donné un\nspectacle très divertissant."
+ },
+ {
+  "n": 139,
+  "fr": "Veuillez recevoir ce petit cadeau en\nguise de remerciements."
+ },
+ {
+  "n": 140,
+  "fr": "Reçu : {color 2}{item[741]}{color 0}."
+ },
+ {
   "n": 141,
   "fr": "Reçus : {color 2}5000 miras{color 0}."
  },
  {
+  "n": 142,
+  "fr": "Vous êtes à présent éligible pour participer\nau tournoi de catégorie « Difficile »."
+ },
+ {
+  "n": 143,
+  "fr": "Revenez donc nous voir lorsque vous\naurez récupéré une « preuve » vous\npermettant de participer à ce tournoi."
+ },
+ {
+  "n": 144,
+  "fr": "Toutes mes félicitations."
+ },
+ {
+  "n": 145,
+  "fr": "Ma foi, vous nous avez donné un\nspectacle très divertissant."
+ },
+ {
+  "n": 146,
+  "fr": "Si vous le souhaitez, vous êtes libres\nde revenir ici à tout moment."
+ },
+ {
+  "n": 147,
+  "fr": "Sur ce, je vous dis adieu..."
+ },
+ {
+  "n": 148,
+  "fr": "Toutes mes félicitations."
+ },
+ {
+  "n": 149,
+  "fr": "Ma foi, vous nous avez donné un\nspectacle très divertissant."
+ },
+ {
+  "n": 150,
+  "fr": "Veuillez recevoir ce petit cadeau en\nguise de remerciements."
+ },
+ {
+  "n": 151,
+  "fr": "Reçu : {color 2}{item[742]}{color 0}."
+ },
+ {
+  "n": 152,
+  "fr": "Reçus : {color 2}10000 miras{color 0}."
+ },
+ {
+  "n": 153,
+  "fr": "Vous êtes à présent éligible pour participer\nau tournoi de catégorie « Cauchemar »."
+ },
+ {
+  "n": 154,
+  "fr": "Revenez donc nous voir lorsque vous\naurez récupéré une « preuve » vous\npermettant de participer à ce tournoi."
+ },
+ {
+  "n": 155,
+  "fr": "Toutes mes félicitations."
+ },
+ {
+  "n": 156,
+  "fr": "Ma foi, vous nous avez donné un\nspectacle très divertissant."
+ },
+ {
+  "n": 157,
+  "fr": "Si vous le souhaitez, vous êtes libres\nde revenir ici à tout moment."
+ },
+ {
+  "n": 158,
+  "fr": "Sur ce, je vous dis adieu..."
+ },
+ {
+  "n": 159,
+  "fr": "Toutes mes félicitations."
+ },
+ {
+  "n": 160,
+  "fr": "Quand même, je ne vous aurais jamais\nimaginé capables de vaincre ces deux-là..."
+ },
+ {
+  "n": 161,
+  "fr": "Je dois dire que je suis impressionné,\npour le coup."
+ },
+ {
+  "n": 162,
+  "fr": "Quoi qu'il en soit, veuillez accepter\nceci."
+ },
+ {
+  "n": 163,
+  "fr": "Reçu : {color 2}{item[743]}{color 0}."
+ },
+ {
+  "n": 164,
+  "fr": "Reçus : {color 2}20000 miras{color 0}."
+ },
+ {
+  "n": 165,
+  "fr": "J'ai bien peur qu'il n'y ait plus de\ntournois supplémentaires, mais n'hésitez\npas à revenir si vous le souhaitez."
+ },
+ {
+  "n": 166,
+  "fr": "Sur ce, je vous dis adieu..."
+ },
+ {
+  "n": 167,
+  "fr": "Toutes mes félicitations."
+ },
+ {
+  "n": 168,
+  "fr": "Ma foi, vous nous avez donné un\nspectacle très divertissant."
+ },
+ {
+  "n": 169,
+  "fr": "Si vous le souhaitez, vous êtes libres\nde revenir ici à tout moment."
+ },
+ {
+  "n": 170,
+  "fr": "Sur ce, je vous dis adieu..."
+ },
+ {
+  "n": 171,
+  "fr": "{color 0}Annexe [Le Tournoi clandestin d'arts martiaux] terminé !"
+ },
+ {
+  "n": 172,
+  "fr": "{color 5}Le tournoi de catégorie « Difficile » est désormais\naccessible."
+ },
+ {
+  "n": 173,
+  "fr": "{color 5}Lorsque vous franchirez la porte avec l'objet\nrequis, vous pourrez y participer."
+ },
+ {
+  "n": 174,
+  "fr": "{color 5}Le tournoi de catégorie « Cauchemar » est désormais\naccessible."
+ },
+ {
+  "n": 175,
+  "fr": "{color 5}Lorsque vous franchirez la porte avec l'objet\nrequis, vous pourrez y participer."
+ },
+ {
   "n": 176,
   "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+ },
+ {
+  "n": 177,
+  "fr": "Dans le coin bleu, nous avons un amour\npuissant comme une tempête.\nVoici l'équipe de Joshua !!"
+ },
+ {
+  "n": 178,
+  "fr": "Dans le coin bleu, il représente\nles Gralsritter de l'Église septienne.\nVoici l'équipe de Kevin !!"
+ },
+ {
+  "n": 179,
+  "fr": "Dans le coin bleu, elle représente\nles Gralsritter de l'Église septienne.\nVoici l'équipe de sœur Ries !!"
+ },
+ {
+  "n": 180,
+  "fr": "Dans le coin bleu, elle représente\nle Centre Technologique de Zeiss.\nVoici l'équipe de Tita !!"
+ },
+ {
+  "n": 181,
+  "fr": "Dans le coin bleu, elle représente\nla Garde royale du Liberl.\nVoici l'équipe du capitaine Julia !!"
+ },
+ {
+  "n": 182,
+  "fr": "Dans le coin bleu, il représente la septième\ndivision blindée de l'armée impériale.\nVoici l'équipe du Major Mueller !!"
+ },
+ {
+  "n": 183,
+  "fr": "Dans le coin bleu, elle représente\nla compagnie de livraison Capua.\nVoici l'équipe de Josette !!"
+ },
+ {
+  "n": 184,
+  "fr": "Dans le coin bleu, elle représente le club\nd'escrime de l'Académie royale de Jenis.\nVoici l'équipe de Kloe !!"
+ },
+ {
+  "n": 185,
+  "fr": "Dans le coin bleu, un bracer confirmé\nde la Guilde des bracers.\nVoici l'équipe de Joshua !!"
+ },
+ {
+  "n": 186,
+  "fr": "Dans le coin bleu, un bracer confirmé\nde la Guilde des bracers.\nVoici l'équipe de Zin !!"
+ },
+ {
+  "n": 187,
+  "fr": "Dans le coin bleu, un poète itinérant\net un musicien au génie inégalé.\nVoici l'équipe d'Olivier !!"
+ },
+ {
+  "n": 188,
+  "fr": "Dans le coin bleu, elle est une vaillante\nbracer de la guilde de Bose.\nVoici l'équipe d'Anelace !!"
+ },
+ {
+  "n": 189,
+  "fr": "Dans le coin bleu, elle est une vaillante\nbracer de la guilde de Rolent.\nVoici l'équipe de Scherazard !!"
+ },
+ {
+  "n": 190,
+  "fr": "Dans le coin bleu, un bracer confirmé\nde la Guilde des bracers.\nVoici l'équipe d'Agate !!"
+ },
+ {
+  "n": 191,
+  "fr": "Dans le coin bleu, une bracer confirmée\nde la Guilde des bracers.\nVoici l'équipe d'Estelle !!"
+ },
+ {
+  "n": 192,
+  "fr": "Dans le coin bleu, il est un ancien colonel de\nla Division du Renseignement de l'armée royale.\nVoici l'équipe de Richard !!"
+ },
+ {
+  "n": 193,
+  "fr": "Dans le coin bleu, elle est l'Ange du\nMassacre de la Société d'Ouroboros.\nVoici l'équipe de Renne !!"
+ },
+ {
+  "n": 194,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe de Joshua !"
+ },
+ {
+  "n": 195,
+  "fr": "Et ainsi, l'équipe de Joshua a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 196,
+  "fr": "Et ainsi, l'équipe de Joshua a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 197,
+  "fr": "Et ainsi, l'équipe de Joshua a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 198,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe de Kevin !"
+ },
+ {
+  "n": 199,
+  "fr": "Et ainsi, l'équipe de Kevin a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 200,
+  "fr": "Et ainsi, l'équipe de Kevin a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 201,
+  "fr": "Et ainsi, l'équipe de Kevin a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 202,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe de Ries !"
+ },
+ {
+  "n": 203,
+  "fr": "Et ainsi, l'équipe de Ries a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 204,
+  "fr": "Et ainsi, l'équipe de Ries a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 205,
+  "fr": "Et ainsi, l'équipe de Ries a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 206,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe de Tita !"
+ },
+ {
+  "n": 207,
+  "fr": "Et ainsi, l'équipe de Tita a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 208,
+  "fr": "Et ainsi, l'équipe de Tita a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 209,
+  "fr": "Et ainsi, l'équipe de Tita a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 210,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe de Julia !"
+ },
+ {
+  "n": 211,
+  "fr": "Et ainsi, l'équipe de Julia a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 212,
+  "fr": "Et ainsi, l'équipe de Julia a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 213,
+  "fr": "Et ainsi, l'équipe de Julia a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 214,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe de Mueller !"
+ },
+ {
+  "n": 215,
+  "fr": "Et ainsi, l'équipe de Mueller a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 216,
+  "fr": "\nEt ainsi, l'équipe de Mueller a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!\n"
+ },
+ {
+  "n": 217,
+  "fr": "Et ainsi, l'équipe de Mueller a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 218,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe de Josette !"
+ },
+ {
+  "n": 219,
+  "fr": "Et ainsi, l'équipe de Josette a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 220,
+  "fr": "Et ainsi, l'équipe de Josette a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 221,
+  "fr": "Et ainsi, l'équipe de Josette a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 222,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe de Kloe !"
+ },
+ {
+  "n": 223,
+  "fr": "Et ainsi, l'équipe de Kloe a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 224,
+  "fr": "Et ainsi, l'équipe de Kloe a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 225,
+  "fr": "Et ainsi, l'équipe de Kloe a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 226,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe de Joshua !"
+ },
+ {
+  "n": 227,
+  "fr": "Et ainsi, l'équipe de Joshua a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 228,
+  "fr": "Et ainsi, l'équipe de Joshua a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 229,
+  "fr": "Et ainsi, l'équipe de Joshua a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 230,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe de Zin !"
+ },
+ {
+  "n": 231,
+  "fr": "Et ainsi, l'équipe de Zin a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 232,
+  "fr": "Et ainsi, l'équipe de Zin a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 233,
+  "fr": "Et ainsi, l'équipe de Zin a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 234,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe d'Olivier !"
+ },
+ {
+  "n": 235,
+  "fr": "Et ainsi, l'équipe d'Olivier a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 236,
+  "fr": "Et ainsi, l'équipe d'Olivier a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 237,
+  "fr": "Et ainsi, l'équipe d'Olivier a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 238,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe d'Anelace !"
+ },
+ {
+  "n": 239,
+  "fr": "Et ainsi, l'équipe d'Anelace a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 240,
+  "fr": "Et ainsi, l'équipe d'Anelace a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 241,
+  "fr": "Et ainsi, l'équipe d'Anelace a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 242,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe de Scherazard !"
+ },
+ {
+  "n": 243,
+  "fr": "Et ainsi, l'équipe de Scherazard a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 244,
+  "fr": "Et ainsi, l'équipe de Scherazard a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 245,
+  "fr": "Et ainsi, l'équipe de Scherazard a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 246,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe d'Agate !"
+ },
+ {
+  "n": 247,
+  "fr": "Et ainsi, l'équipe d'Agate a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 248,
+  "fr": "Et ainsi, l'équipe d'Agate a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 249,
+  "fr": "Et ainsi, l'équipe d'Agate a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 250,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe d'Estelle !"
+ },
+ {
+  "n": 251,
+  "fr": "Et ainsi, l'équipe d'Estelle a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 252,
+  "fr": "Et ainsi, l'équipe d'Estelle a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 253,
+  "fr": "Et ainsi, l'équipe d'Estelle a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 254,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe de Richard !"
+ },
+ {
+  "n": 255,
+  "fr": "Et ainsi, l'équipe de Richard a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 256,
+  "fr": "Et ainsi, l'équipe de Richard a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 257,
+  "fr": "Et ainsi, l'équipe de Richard a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 258,
+  "fr": "Le match est terminé !!\nLa victoire revient à l'équipe de Renne !"
+ },
+ {
+  "n": 259,
+  "fr": "Et ainsi, l'équipe de Renne a remporté\nle tournoi de catégorie Normal !\nBravo à eux !!"
+ },
+ {
+  "n": 260,
+  "fr": "Et ainsi, l'équipe de Renne a remporté\nle tournoi de catégorie Difficile !\nBravo à eux !!"
+ },
+ {
+  "n": 261,
+  "fr": "Et ainsi, l'équipe de Renne a remporté\nle tournoi de catégorie Cauchemar !\nBravo à eux !!"
+ },
+ {
+  "n": 262,
+  "fr": "{color 5}#0W―――――――――――――――――――――――――――\n\nLe tournoi se déroule en trois manches.\nÀ chaque manche, vous devrez affronter et vaincre une équipe\ndifférente. En cas de défaite, votre participation est terminée.\n\nAprès chaque match, l'entièreté de vos PV et PE sont restaurés.\n(※ Vos PT restent inchangés.)\n\n―――――――――――――――――――――――――――#20W"
+ },
+ {
+  "n": 263,
+  "fr": "{color 5}#0W―――――――――――――――――――――――――――\n\nLe tournoi se déroule en quatre manches.\nÀ chaque manche, vous devrez affronter et vaincre une équipe\ndifférente. En cas de défaite, votre participation est terminée.\n\nAprès chaque match, l'entièreté de vos PV et PE sont restaurés.\n(※ Vos PT restent inchangés.)\n\n―――――――――――――――――――――――――――#20W"
  }
 ]

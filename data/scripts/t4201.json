@@ -1,27 +1,27 @@
 [
  {
   "n": 1,
-  "fr": "{color 12}{0x18}Ce fut à ce moment que je pris une décision \nau fond de mon cœur :"
+  "fr": "{color 12}{0x18}... Votre Altesse Klaudia,\nsachez que ma décision est prise."
  },
  {
   "n": 2,
-  "fr": "{color 12}{0x18}Je ferais tout ce que je pourrais pour \nsoutenir Son Altesse, la future reine de cette nation."
+  "fr": "{color 12}{0x18}Je serai là pour vous lorsque vous deviendrez reine."
  },
  {
   "n": 3,
-  "fr": "{color 12}{0x18}... Mais à cette fin, je me résolus aussi à \naccepter n'importe quelle promotion que je recevrais."
+  "fr": "{color 12}{0x18}À cette fin, Sa Majesté m'a confié\nune mission importante."
  },
  {
   "n": 4,
-  "fr": "{color 12}{0x18}Aucun doute que plus je monterais dans \nla hiérarchie, plus mes chances de la rencontrer \ndiminueraient..."
+  "fr": "{color 12}{0x18}... Aucun doute que plus je monterai dans \nla hiérarchie, moins nous aurons d'opportunités\nde nous rencontrer..."
  },
  {
   "n": 5,
-  "fr": "{color 12}{0x18}... Mais même si nous ne pouvons nous \nrencontrer en personne, même si je dois le faire à \ndistance, je veux être en mesure de la soutenir."
+  "fr": "{color 12}{0x18}Cependant, je continuerai de vous soutenir."
  },
  {
   "n": 6,
-  "fr": "{color 12}{0x18}Cette décision est peut-être égoïste, mais \nj'espère que vous pouvez me pardonner de l'avoir prise, \nVotre Altesse."
+  "fr": "{color 12}{0x18}J'espère que vous pourrez pardonner\ncette décision égoïste de ma part."
  },
  {
   "n": 7,
@@ -29,7 +29,7 @@
  },
  {
   "n": 8,
-  "fr": "... Est-ce donc toi, Julia ?"
+  "fr": "... Est-ce que c'est toi, Julia ?"
  },
  {
   "n": 9,
@@ -37,19 +37,19 @@
  },
  {
   "n": 10,
-  "fr": "V-Votre Altesse ?! Sieg ?!"
+  "fr": "... V-Votre Altesse ?! Sieg ?!"
  },
  {
   "n": 11,
-  "fr": "C-Comment cela se fait-il que vous soyez déjà de retour \nici ?"
+  "fr": "P-Pourquoi êtes-vous ici... ?"
  },
  {
   "n": 12,
-  "fr": "Oh, pensais-tu que j'étais encore à la villa ?"
+  "fr": "... Oh, pensais-tu que j'étais encore \nen pleine inspection à la villa ?"
  },
  {
   "n": 13,
-  "fr": "Hi hi. Je m'attendais à y être, moi aussi, mais il n'y \navait pas beaucoup de gens là-bas aujourd'hui, donc \nj'ai pu partir plus tôt que prévu."
+  "fr": "Hi hi, il semblerait qu'il n'y avait pas beaucoup\nde gens là-bas aujourd'hui, donc j'ai pu partir\nplus tôt que prévu."
  },
  {
   "n": 14,
@@ -57,7 +57,7 @@
  },
  {
   "n": 15,
-  "fr": "Je suis tout autant surprise de te voir ici, en fait. Je \ncroyais que l'on t'avait donné un jour de congé, \naujourd'hui ?"
+  "fr": "Je suis tout autant surprise de te voir ici, Julia.\nJe croyais que l'on t'avait donné\nun jour de congé, aujourd'hui ?"
  },
  {
   "n": 16,
@@ -65,7 +65,7 @@
  },
  {
   "n": 17,
-  "fr": "Ha ha. Effectivement, c'était le cas."
+  "fr": "Ha ha. Effectivement, c'était le cas.\nJe dois dire que c'était plutôt divertissant."
  },
  {
   "n": 18,
@@ -73,11 +73,11 @@
  },
  {
   "n": 19,
-  "fr": "Le temps que nous avons passé ensemble a simplement \nfilé."
+  "fr": "J'étais tellement absorbée dans notre conversation\nque j'en ai perdu la notion du temps."
  },
  {
   "n": 20,
-  "fr": "Je dois mes plus profonds remerciements à Sa Majesté \npour m'avoir donné cette opportunité."
+  "fr": "Je me dois de remercier Sa Majesté \npour m'avoir donné cette opportunité."
  },
  {
   "n": 21,
@@ -85,11 +85,11 @@
  },
  {
   "n": 22,
-  "fr": "Mhh... Julia ?"
+  "fr": "Euh... Julia ?"
  },
  {
   "n": 23,
-  "fr": "Je me rends compte que cela puisse paraître inopiné, \nmais je voulais te remercier de toujours me soutenir."
+  "fr": "Je souhaite te remercier d'avoir toujours\nété là pour me soutenir."
  },
  {
   "n": 24,
@@ -97,27 +97,27 @@
  },
  {
   "n": 25,
-  "fr": "Mais ceci est quelque chose que j'aurais dû faire il y \na bien longtemps. Je n'arrive pas à croire que j'aie \nmis autant de temps à énoncer cette évidence."
+  "fr": "Je ne m'en étais pas rendu compte\njusqu'à présent, donc je n'en avais jamais\nvraiment eu l'opportunité..."
  },
  {
   "n": 26,
-  "fr": "Tout ce que mes parents m'auraient autrement appris, \ntu as fini par le faire à leur place."
+  "fr": "Mais maintenant que j'y pense, tout ce que\nmes parents m'auraient autrement appris,\ntu as fini par le faire à leur place."
  },
  {
   "n": 27,
-  "fr": "Comment me battre, comment me comporter, comment \npenser... c'est comme si je commençais seulement à \nréaliser combien ce qui fait partie de moi vient de toi."
+  "fr": "Que ce soit comment me défendre ou comment\nme comporter... C'est à toi que je dois\ntout ce que je sais aujourd'hui."
  },
  {
   "n": 28,
-  "fr": "J'ai l'impression d'avoir grandi en te voyant toujours \ncomme un modèle."
+  "fr": "J'ai l'impression d'avoir grandi\nen te voyant toujours comme un modèle..."
  },
  {
   "n": 29,
-  "fr": "Je me souviens de Grand-mère riant de moi une fois, \nau sujet d'à quel point je te suis semblable, aussi."
+  "fr": "Ah oui, je me souviens que cela faisait\nrire Grand-mère, aussi."
  },
  {
   "n": 30,
-  "fr": "Même dans les détails, comme la manière dont je \nmarche et bouge, elle dit que je suis juste comme toi."
+  "fr": "Même dans les moindres détails, comme\nla manière dont je marche et bouge,\nelle dit que je suis juste comme toi."
  },
  {
   "n": 31,
@@ -137,11 +137,11 @@
  },
  {
   "n": 35,
-  "fr": "(Pendant tout ce temps, j'ai vraiment été juste à ses \ncôtés...)"
+  "fr": "(Pendant tout ce temps, j'ai toujours été\naux côtés de Son Altesse...)"
  },
  {
   "n": 36,
-  "fr": "(J'ai passé tout ce temps à m'inquiéter car je ne pouvais \nla voir aux miens, mais en ce qui la concerne, j'étais \ntoujours là.)"
+  "fr": "(J'ai passé tout ce temps à m'inquiéter\ncar je ne pouvais la voir aux miens, mais\nen ce qui la concerne, j'étais toujours là.)"
  },
  {
   "n": 37,
@@ -157,39 +157,39 @@
  },
  {
   "n": 40,
-  "fr": "Je ne crois pas que je serai en mesure de vous servir \ntel que je l'ai toujours fait plus longtemps."
+  "fr": "Je ne crois pas que je serai en mesure\nde vous servir tel que je l'ai toujours fait\nplus longtemps."
  },
  {
   "n": 41,
-  "fr": "Mais même maintenant, je souhaite faire tout ce que \nje peux pour vous protéger et vous soutenir."
+  "fr": "Mais même maintenant, je souhaite faire\ntout ce que je peux pour vous protéger\net vous soutenir."
  },
  {
   "n": 42,
-  "fr": "Je souhaite continuer à vous servir, à être votre amie... \net votre sœur, également."
+  "fr": "Je souhaite continuer à vous servir,\nà être votre amie... \net votre sœur, également."
  },
  {
   "n": 43,
-  "fr": "Alors... s'il vous plait, essayez de ne pas trop en faire \npendant mon absence."
+  "fr": "Alors... s'il vous plait, essayez de\nne pas trop en faire pendant mon absence."
  },
  {
   "n": 44,
-  "fr": "Et même si je ne suis pas en mesure d'être près de vous \ntout le temps, je veux tout de même que vous sachiez \nque vous pouvez toujours faire appel à moi si besoin."
+  "fr": "Et si vous avez besoin de quoi que ce soit,\nsachez que vous pouvez toujours faire appel à moi."
  },
  {
   "n": 45,
-  "fr": "Oui..."
+  "fr": "Julia..."
  },
  {
   "n": 46,
-  "fr": "Hi hi. Bien entendu."
+  "fr": "... Hi hi. Bien entendu."
  },
  {
   "n": 47,
-  "fr": "Cela dit, je ne peux promettre de ne pas \ninvolontairement profiter de ta gentillesse quand je \nle ferai."
+  "fr": "Cela dit, je ne peux promettre de ne pas \ninvolontairement profiter de ta gentillesse\nquand je le ferai."
  },
  {
   "n": 48,
-  "fr": "Julia, je suis toujours heureuse de t'avoir sur qui \ncompter."
+  "fr": "Julia, j'espère pouvoir continuer à compter\nsur toi."
  },
  {
   "n": 49,
@@ -201,15 +201,15 @@
  },
  {
   "n": 51,
-  "fr": "Malgré sa réticence initiale, le jour de congé de Julia se \nmontra bien plus appréciable que ce à quoi elle s'était \nattendue..."
+  "fr": "Pour la première fois depuis longtemps,\nJulia put se permettre un jour de congé..."
  },
  {
   "n": 52,
-  "fr": "... Et il semblait inévitable que le parfum du thé qu'elle \nbût ce jour-là resterait à jamais gravé dans sa mémoire."
+  "fr": "... Et il semblait inévitable que le parfum du thé\nqu'elle bût ce jour-là resterait à jamais gravé\ndans sa mémoire."
  },
  {
   "n": 53,
-  "fr": "{color 0}Épisode [Rencontre fortuite] terminé !"
+  "fr": "{color 0}Épisode [Le congé de Julia] terminé !"
  },
  {
   "n": 54,
@@ -249,7 +249,7 @@
  },
  {
   "n": 63,
-  "fr": "Mais ça fait plaisir de voir que vous allez bien, ta \nmaîtresse et toi."
+  "fr": "Mais ça fait plaisir de voir que vous allez bien,\nta maîtresse et toi."
  },
  {
   "n": 64,
@@ -265,11 +265,11 @@
  },
  {
   "n": 67,
-  "fr": "J'espère ne pas causer de problèmes en faisant ainsi \nle tour du château."
+  "fr": "J'espère ne pas causer de problèmes\nen faisant ainsi le tour du château."
  },
  {
   "n": 68,
-  "fr": "La vue depuis cette terrasse est certainement très \nbelle, n'est-ce pas ?"
+  "fr": "La vue depuis cette terrasse est certainement\ntrès belle, n'est-ce pas ?"
  },
  {
   "n": 69,
@@ -277,15 +277,15 @@
  },
  {
   "n": 70,
-  "fr": "Comment as-tu fini par travailler pour le chancelier \nOsborne ?"
+  "fr": "Je ne comprends pas...\nComment as-tu fini par travailler\npour le chancelier Osborne ?"
  },
  {
   "n": 71,
-  "fr": "Mhh ? Je suis désolé. Je n'ai pas la moindre idée de \nce que vous voulez dire."
+  "fr": "Hmm... Désolé, je n'ai pas la moindre idée\nde ce que vous voulez dire."
  },
  {
   "n": 72,
-  "fr": "Me prendriez-vous par hasard pour quelqu'un d'autre ?"
+  "fr": "Me prendriez-vous par hasard pour\nquelqu'un d'autre ?"
  },
  {
   "n": 73,
@@ -293,35 +293,35 @@
  },
  {
   "n": 74,
-  "fr": "Tu étais le président du bureau des étudiants de \nl'académie royale Jenis, où tu étudiais avant de partir \nsoudainement il y a deux ans."
+  "fr": "Il y a encore deux ans, tu étais le président\ndu bureau des étudiants de l'académie\nroyale Jenis."
  },
  {
   "n": 75,
-  "fr": "Alors non. Je ne te prends pas pour quelqu'un d'autre."
+  "fr": "... Et non, je ne crois pas me tromper\nde personne."
  },
  {
   "n": 76,
-  "fr": "Ah, mais c'est là que vous vous trompez ! Car mon \nnom est en fait Lech Terarundel."
+  "fr": "Ah, mais c'est là que vous vous trompez !\nCar mon nom est en fait Lech Terarundel."
  },
  {
   "n": 77,
-  "fr": "Je peux certainement voir comment nos noms \npourraient être confondus, cependant. Ils SONT si \nsimilaires, c'est effrayant."
+  "fr": "Je le redis, vous devez certainement penser\nà quelqu'un d'autre."
  },
  {
   "n": 78,
-  "fr": "Enfin, maintenant, vous le savez. S'il vous plait, \nappelez-moi simplement Lech."
+  "fr": "Enfin, maintenant, vous le savez. Vous pouvez\nm'appeler Lech ou Terarundel, selon\nce qui vous sied le mieux."
  },
  {
   "n": 79,
-  "fr": "N'essaie pas de te moquer de moi, Lechter !"
+  "fr": "Ne... Ne te moque pas de moi, Lechter !"
  },
  {
   "n": 80,
-  "fr": "As-tu la moindre idée d'à quel point nous étions tous \ninquiets quand tu as simplement disparu sans un mot ?!"
+  "fr": "Tu as eu l'audace de laisser un formulaire de\ndépart et de disparaître sans un mot... !"
  },
  {
   "n": 81,
-  "fr": "Tu as remis ton formulaire de départ de l'académie, \npuis tu n'as plus jamais été revu !"
+  "fr": "Leo, Lucy, Jill, Hans...\nIls se faisaient tous un sang d'encre pour toi !"
  },
  {
   "n": 82,
@@ -329,15 +329,15 @@
  },
  {
   "n": 83,
-  "fr": "Même Leo, qui est d'ordinaire calme, a laissé échapper \nun cri de colère quand il l'a appris !"
+  "fr": "Leo, qui était d'ordinaire calme, était\nhors de lui quand c'est arrivé !"
  },
  {
   "n": 84,
-  "fr": "Et tout ce que Lucy pouvait faire était de sourire \ntristement et dire « c'est tout à fait lui », les larmes \naux yeux tout ce temps !"
+  "fr": "Lucy s'efforçait de sourire, les larmes aux\nyeux, en disant « c'est tout à fait lui » !"
  },
  {
   "n": 85,
-  "fr": "Jill et Hans avaient le cœur brisé. Et moi aussi !"
+  "fr": "Jill et Hans avaient le cœur brisé.\nEt moi aussi, évidemment !"
  },
  {
   "n": 86,
@@ -345,7 +345,7 @@
  },
  {
   "n": 87,
-  "fr": "Après tout ce temps, tu te montres enfin, en sachant \ntrès bien que je suis ici, et CECI est la manière dont tu \nte comportes ? En prétendant être quelqu'un d'autre ?"
+  "fr": "Alors que tu savais que j'étais dans ce\nchâteau, tu apparais et fais comme\ns'il ne s'était rien passé ?!"
  },
  {
   "n": 88,
@@ -361,15 +361,15 @@
  },
  {
   "n": 91,
-  "fr": "Désolé, désolé. Pas besoin de prendre un regard \neffrayant."
+  "fr": "Désolé, désolé. Pas besoin de prendre\nun regard si effrayant."
  },
  {
   "n": 92,
-  "fr": "Tu prends toujours les choses beaucoup trop au sérieux."
+  "fr": "Mais plus sérieusement,\nT'es toujours aussi têtue, tu sais ?"
  },
  {
   "n": 93,
-  "fr": "On dirait qu'il va falloir plus que d'endosser le rôle de \nprincesse héritière pour changer cette part de toi."
+  "fr": "On dirait qu'il va falloir plus que d'endosser\nle rôle de princesse héritière pour changer\ncette part de toi."
  },
  {
   "n": 94,
@@ -377,19 +377,19 @@
  },
  {
   "n": 95,
-  "fr": "Mais tu sais ? Te voir me fait un peu me sentir soulagé."
+  "fr": "Mais tu sais ? Au moins, ça me soulage un peu."
  },
  {
   "n": 96,
-  "fr": "Je m'étais toujours dit que si quelqu'un comme toi \ndevenait princesse héritière, tu aurais pratiquement \naucune liberté de faire autre chose que de travailler."
+  "fr": "Te connaissant, je me disais que tu aurais\npratiquement aucune liberté de faire quoi\nque ce soit en tant que princesse héritière."
  },
  {
   "n": 97,
-  "fr": "Mais de tout ce que j'ai entendu, on dirait que tu \nt'en sors bien, en fait."
+  "fr": "Mais de tout ce que j'ai entendu, on dirait\nque tu t'en sors bien, en fait."
  },
  {
   "n": 98,
-  "fr": "Et tu t'es même fait de nouveaux bons amis après que \nje sois parti de l'académie, hein ? Super !"
+  "fr": "Tu t'es fait pas mal de nouveaux amis\naprès que je sois parti de l'académie, hein ?"
  },
  {
   "n": 99,
@@ -401,19 +401,19 @@
  },
  {
   "n": 101,
-  "fr": "Néanmoins, c'est grâce à toi que j'ai pu changer. Tu \nas été le premier à m'orienter dans la bonne direction."
+  "fr": "Néanmoins, c'est grâce à toi que j'ai pu changer.\nTu as été le premier à m'orienter\ndans la bonne direction."
  },
  {
   "n": 102,
-  "fr": "Je n'ai jamais eu la chance de te remercier comme il \nse devait après que tu sois parti..."
+  "fr": "Je n'ai jamais eu la chance de te remercier\ncomme il se devait après que tu sois parti..."
  },
  {
   "n": 103,
-  "fr": "... Mais pendant tout ce temps, j'ai toujours été \nreconnaissante envers toi."
+  "fr": "... Mais pendant tout ce temps, j'ai toujours\nété reconnaissante envers toi."
  },
  {
   "n": 104,
-  "fr": "Eh bien, considère que j'en suis honoré."
+  "fr": "Eh bien, tu m'en vois honoré."
  },
  {
   "n": 105,
@@ -433,39 +433,39 @@
  },
  {
   "n": 109,
-  "fr": "J'étais là, sous le charme d'à quel point tu étais \ndevenue jolie, me demandant si ça pouvait être le \ndébut de quelque chose de magique..."
+  "fr": "J'étais là, sous le charme d'à quel point\ntu étais devenue jolie..."
  },
  {
   "n": 110,
-  "fr": "... Et au lieu de ça ? Mes rêves de romance et de \nbisous sont réduits à néant avant même d'avoir pu \ncommencer."
+  "fr": "... et il a fallu que mes rêves soient réduits\nà néant avant même d'avoir pu commencer."
  },
  {
   "n": 111,
-  "fr": "Hi hi. Je sais que tu ne penses pas un mot de cela, \ntu sais."
+  "fr": "Hi hi. Je sais que tu ne penses pas un mot\nde tout ceci."
  },
  {
   "n": 112,
-  "fr": "Tu es toi-même très élégant, cela dit. C'est surprenant \nà voir."
+  "fr": "Tu es toi-même très élégant, cela dit.\nC'est surprenant à voir."
  },
  {
   "n": 113,
-  "fr": "Toutes les fois où je t'ai vu avant aujourd'hui, c'était \ndans cet uniforme tout froissé, porté de la manière \nla plus négligée imaginable."
+  "fr": "D'aussi loin que je me souvienne, tu portais\ntoujours ton uniforme de la manière\nla plus négligée imaginable."
  },
  {
   "n": 114,
-  "fr": "Je te ferai dire que j'exprimais simplement mon \nstyle vestimentaire !"
+  "fr": "C'était la mode du moment, voyons."
  },
  {
   "n": 115,
-  "fr": "C'était pas de la paresse ou de la négligence ! Tout \nétait soigneusement calculé et considéré pour avoir \nun maximum d'effet."
+  "fr": "Cette apparence négligée était soigneusement\ncalculée et considérée pour avoir\nun maximum d'effet."
  },
  {
   "n": 116,
-  "fr": "... Ce qui est effrayant, c'est que je te crois vraiment."
+  "fr": "... Ce qui est effrayant, c'est que\nje te crois vraiment."
  },
  {
   "n": 117,
-  "fr": "Tu as toujours semblé ne te soucier de rien d'autre que \nde t'amuser et de causer des problèmes, cependant, \nau fond, tu étais très mature pour ton âge. "
+  "fr": "Tu avais beau ne rien faire d'autre que \nt'amuser et causer des problèmes,\nau fond, tu étais très mature pour ton âge. "
  },
  {
   "n": 118,
@@ -477,7 +477,7 @@
  },
  {
   "n": 120,
-  "fr": "Je vais te le demander une nouvelle fois, Lechter..."
+  "fr": "Je te le demande une nouvelle fois, Lechter..."
  },
  {
   "n": 121,
@@ -485,19 +485,19 @@
  },
  {
   "n": 122,
-  "fr": "Que t'est-il arrivé entre le moment où tu as remis \nton formulaire de départ de l'académie et maintenant ?"
+  "fr": "Que s'est-il passé depuis ton départ\nde l'académie ?"
  },
  {
   "n": 123,
-  "fr": "Oups. Je crois que c'est probablement l'heure que \nl'aéronef arrive."
+  "fr": "Oups. Je crois que c'est l'heure à laquelle\nl'aéronef arrive."
  },
  {
   "n": 124,
-  "fr": "Je vais devoir t'arrêter là et y aller."
+  "fr": "Si tu veux bien m'excuser, il va être temps\nque je file."
  },
  {
   "n": 125,
-  "fr": "Qu... ?"
+  "fr": "Qu..."
  },
  {
   "n": 126,
@@ -505,7 +505,7 @@
  },
  {
   "n": 127,
-  "fr": "La prochaine fois que je te verrai, je te ramènerai du \nsalami érébonien en souvenir, OK ?"
+  "fr": "La prochaine fois que je te verrai,\nje te ramènerai du salami érébonien\nen souvenir, OK ?"
  },
  {
   "n": 128,
@@ -513,19 +513,19 @@
  },
  {
   "n": 129,
-  "fr": "A-Attendez !"
+  "fr": "A-Attends !"
  },
  {
   "n": 130,
-  "fr": "Comptes-tu simplement disparaître sans rien me dire \nune deuxième fois ?!"
+  "fr": "Comptes-tu simplement disparaître\nsans rien me dire une deuxième fois ?!"
  },
  {
   "n": 131,
-  "fr": "Oh. J'ai une question importante pour toi."
+  "fr": "Oh, au fait, Kloe."
  },
  {
   "n": 132,
-  "fr": "Tu es tombée amoureuse de quelqu'un pendant que \nj'étais pas là ?"
+  "fr": "Tu es tombée amoureuse de quelqu'un\npendant que j'étais pas là ?"
  },
  {
   "n": 133,
@@ -537,15 +537,15 @@
  },
  {
   "n": 135,
-  "fr": "Aww ! C'est trop mignon ! Premier amour, hein ?"
+  "fr": "Aww, c'est trop mignon !\nPremier amour, hein ?"
  },
  {
   "n": 136,
-  "fr": "Ça fait quoi ? Un moment le cœur s'emballe, un autre \nc'est la fin du monde ?"
+  "fr": "Ça fait quoi ? Un moment le cœur s'emballe,\nun autre c'est la fin du monde ?"
  },
  {
   "n": 137,
-  "fr": "Tu n'as pas intérêt à te mettre à te moquer de moi !"
+  "fr": "A-Allons...\nNe te moque pas de moi, s'il te plaît !"
  },
  {
   "n": 138,
@@ -553,11 +553,11 @@
  },
  {
   "n": 139,
-  "fr": "Mais tu as raison, cependant. Ceci est la vérité."
+  "fr": "Mais tu as raison, cependant.\nIl y a bien quelqu'un que j'aime."
  },
  {
   "n": 140,
-  "fr": "Il m'a rejetée exactement à cet endroit, il n'y a pas si \nlongtemps."
+  "fr": "Il m'a rejetée exactement à cet endroit,\nil n'y a pas si longtemps."
  },
  {
   "n": 141,
@@ -565,7 +565,7 @@
  },
  {
   "n": 142,
-  "fr": "C'est une coïncidence que j'avais PAS vue venir !"
+  "fr": "Ça, c'est une coïncidence que même moi,\nj'avais pas vu venir !"
  },
  {
   "n": 143,
@@ -573,15 +573,15 @@
  },
  {
   "n": 144,
-  "fr": "J'ai l'impression que tu sais tout, parfois."
+  "fr": "Parfois, j'ai vraiment l'impression que\nrien ne t'échappe."
  },
  {
   "n": 145,
-  "fr": "Hé. Je suis pas un genre de divinité omnisciente."
+  "fr": "Hé. C'est pas non plus comme si j'étais\nune sorte de divinité omnisciente."
  },
  {
   "n": 146,
-  "fr": "C'est ce qui rend le monde si intéressant, à mes yeux."
+  "fr": "C'est ce qui rend le monde si intéressant,\nà mes yeux."
  },
  {
   "n": 147,
@@ -593,11 +593,11 @@
  },
  {
   "n": 149,
-  "fr": "Connaître la douleur d'un amour perdu est ce qui fait \ns'épanouir une fille, à mon humble avis."
+  "fr": "Il faut connaître ce genre de douleur\npour qu'une fille puisse s'épanouir."
  },
  {
   "n": 150,
-  "fr": "Est-ce que tu as l'impression que cette expérience \nt'a permis de te rapprocher de la personne que tu \nveux être ?"
+  "fr": "Dis, tu penses que cette expérience t'a permis\nde te rapprocher de ce que tu veux être ?"
  },
  {
   "n": 151,
@@ -613,7 +613,7 @@
  },
  {
   "n": 154,
-  "fr": "As-tu l'impression de te rapprocher de la personne \nque tu veux devenir ?"
+  "fr": "As-tu l'impression de te rapprocher\nde la personne que tu veux devenir ?"
  },
  {
   "n": 155,
@@ -625,34 +625,34 @@
  },
  {
   "n": 157,
-  "fr": "C'est un peu dur de faire ça quand j'ai pas une \n« personne que je veux devenir », déjà."
+  "fr": "... Il y a pas vraiment quoi que ce soit\nque je souhaite devenir, tu sais."
  },
  {
   "n": 158,
-  "fr": "Je reste juste avec lui parce qu'on dirait que ça va \nêtre marrant. C'est tout."
+  "fr": "Je reste avec lui juste parce que je me dis\nque ça pourrait être marrant. C'est tout."
  },
  {
   "n": 159,
-  "fr": "Je faisais déjà ça avant de rejoindre l'académie, en \nfait."
+  "fr": "C'était déjà comme ça avant de rejoindre\nl'académie."
  },
  {
   "n": 160,
-  "fr": "Qu... ?"
+  "fr": "Comment... ?"
  },
  {
   "n": 161,
-  "fr": "Ce prince se montre étonnamment capable, mais il \narrive toujours pas à la cheville du chancelier."
+  "fr": "Ce prince est plutôt capable, oui,\nmais le vieux est un monstre.\nIl lui arrive toujours pas à la cheville."
  },
  {
   "n": 162,
-  "fr": "Dis-lui de surveiller ses arrières, hein ?"
+  "fr": "Dis-lui juste de penser à surveiller\nses arrières, hein ?"
  },
  {
   "n": 163,
-  "fr": "Pour pas qu'il se fasse bouffer par ce monstre une \nfois qu'il en aura marre de danser."
+  "fr": "Pour pas qu'il se fasse bouffer par ce monstre\nune fois qu'il en aura marre de danser."
  },
  {
   "n": 164,
-  "fr": "... Au revoir, Lechter..."
+  "fr": "... Lechter..."
  }
 ]

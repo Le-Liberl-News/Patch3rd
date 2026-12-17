@@ -1,7 +1,135 @@
 [
  {
+  "n": 1,
+  "fr": "Eh bien, bonjour ! Tu es revenu me \nvoir, n'est-ce pas ? Ça alors, \nn'es-tu pas un amour ?"
+ },
+ {
+  "n": 2,
+  "fr": "Alors, voudrais-tu faire une \nnouvelle partie ?"
+ },
+ {
+  "n": 3,
+  "fr": "Hé. Comment ça va ?"
+ },
+ {
+  "n": 4,
+  "fr": "Hi hi. C'est moi ! Tu te souviens \nde moi, n'est-ce pas ?"
+ },
+ {
+  "n": 5,
+  "fr": "Merci d'avoir fait tout ce chemin \npour venir me voir."
+ },
+ {
+  "n": 6,
+  "fr": "J'espère que nous nous amuserons \ntous les deux assez pour que cela \nen vaille la peine pour toi. ♪"
+ },
+ {
+  "n": 7,
+  "fr": "... Comment ? Que fais-je \ndonc ici ?"
+ },
+ {
+  "n": 8,
+  "fr": "Tu ne viens pas vraiment de me \ndemander cela, n'est-ce pas ? \nAllons, allons. Un garçon se doit \nd'avoir ses secrets. ㈱"
+ },
+ {
+  "n": 9,
+  "fr": "Enfin, passons à des choses plus \nimportantes, d'accord ? Je te \nréserve quelque chose d'amusant \naujourd'hui."
+ },
+ {
+  "n": 10,
+  "fr": "Cela s'appelle « Qui veut gagner des miras ? »{wait}\nAu cas où tu n'aurais pas compris, c'est un jeu \nplein de questions amusantes pour voir à quel \npoint tu t'y connais en Trails."
+ },
+ {
+  "n": 11,
+  "fr": "Prêt à essayer ? Tu l'es, \nn'est-ce pas ?"
+ },
+ {
+  "n": 12,
+  "fr": "{0x18}{color 5}Devenir un mirannaire ?"
+ },
+ {
+  "n": 13,
+  "fr": "[Jouer]"
+ },
+ {
   "n": 14,
   "fr": "[Quitter]"
+ },
+ {
+  "n": 15,
+  "fr": "★ Normal"
+ },
+ {
+  "n": 16,
+  "fr": "★ Difficile"
+ },
+ {
+  "n": 17,
+  "fr": "★ Brutal"
+ },
+ {
+  "n": 18,
+  "fr": "★ Fou"
+ },
+ {
+  "n": 19,
+  "fr": "★ Normal"
+ },
+ {
+  "n": 20,
+  "fr": "★ Difficile"
+ },
+ {
+  "n": 21,
+  "fr": "★ Brutal"
+ },
+ {
+  "n": 22,
+  "fr": "Fou"
+ },
+ {
+  "n": 23,
+  "fr": "★ Normal"
+ },
+ {
+  "n": 24,
+  "fr": "★ Difficile"
+ },
+ {
+  "n": 25,
+  "fr": "Brutal"
+ },
+ {
+  "n": 26,
+  "fr": "★ Normal"
+ },
+ {
+  "n": 27,
+  "fr": "Difficile"
+ },
+ {
+  "n": 28,
+  "fr": "Très bien. J'espérais que tu \ndirais cela."
+ },
+ {
+  "n": 29,
+  "fr": "Bon, si tu veux bien m'excuser, je \nferais mieux d'aller me changer..."
+ },
+ {
+  "n": 30,
+  "fr": "Je ne te ferai pas attendre trop \nlongtemps, d'accord ? ♪"
+ },
+ {
+  "n": 31,
+  "fr": "Rohh... Eh bien, tu n'es pas drôle."
+ },
+ {
+  "n": 32,
+  "fr": "\nEnfin bon. Si tu changes d'avis, \nje serai juste ici."
+ },
+ {
+  "n": 33,
+  "fr": "En attendant, à plus tard !"
  },
  {
   "n": 34,
@@ -16,12 +144,56 @@
   "fr": "[Quitter]"
  },
  {
+  "n": 37,
+  "fr": "{color 5}#0W―――――――――――――――――――――――――――\n\nChaque manche est composée de dix questions à choix multiples. Choisissez la \nbonne réponse pour chacune d'entre elles dans le temps imparti pour gagner.\n\nChoisir une mauvaise réponse ou dépasser le temps imparti pour une question \nassombrira l'un des cercles en haut de l'écran. Lorsque tous les trois cercles \ndeviennent gris, vous perdez la manche.\n\n―――――――――――――――――――――――――――#20W"
+ },
+ {
+  "n": 38,
+  "fr": "Aww. C'est vraiment dommage."
+ },
+ {
+  "n": 39,
+  "fr": "Bien, qu'aimerais-tu faire, \nà présent ? Prêt à réessayer ?"
+ },
+ {
   "n": 40,
   "fr": "{0x18}{color 5}Recommencer le mini-jeu ?"
  },
  {
+  "n": 41,
+  "fr": "Ouiii ! Tu as réussi ! Je savais \nque tu en étais capable. ♪"
+ },
+ {
+  "n": 42,
+  "fr": "Bien, je me suis beaucoup amusé \naujourd'hui, donc je pense que je \nvais faire des choses dans mon \ncoin, maintenant."
+ },
+ {
+  "n": 43,
+  "fr": "Si tu as envie de faire une autre \nmanche, cela dit, tu sais où me \ntrouver."
+ },
+ {
+  "n": 44,
+  "fr": "Sur ce, bye bye ! ♪"
+ },
+ {
+  "n": 45,
+  "fr": "{color 0}Épisode [Le Kisequiz] terminé !"
+ },
+ {
+  "n": 46,
+  "fr": "{color 5}Reçue : {item item[486]}{color 5}."
+ },
+ {
   "n": 47,
   "fr": "{color 5}Recette apprise : [{color 2}{item item[486]}{color 5}]."
+ },
+ {
+  "n": 48,
+  "fr": "{color 5}Bravo ! Vous pouvez maintenant jouer en mode difficile."
+ },
+ {
+  "n": 49,
+  "fr": "{color 5}Vous pouvez sélectionner la difficulté après être entré \ndans la Porte du Soleil et avoir décidé de jouer ou non \nune autre manche."
  },
  {
   "n": 50,
@@ -36,12 +208,52 @@
   "fr": "[Quitter]"
  },
  {
+  "n": 53,
+  "fr": "{color 5}#0W―――――――――――――――――――――――――――\n\nChaque manche est composée de dix questions à choix multiples. Choisissez la \nbonne réponse pour chacune d'entre elles dans le temps imparti pour gagner.\n\nChoisir une mauvaise réponse ou dépasser le temps imparti pour une question \nassombrira l'un des cercles en haut de l'écran. Lorsque tous les trois cercles \ndeviennent gris, vous perdez la manche.\n\n―――――――――――――――――――――――――――#20W"
+ },
+ {
+  "n": 54,
+  "fr": "Aww. C'est vraiment dommage."
+ },
+ {
+  "n": 55,
+  "fr": "Bien, qu'aimerais-tu faire, \nà présent ? Prêt à réessayer ?"
+ },
+ {
   "n": 56,
   "fr": "{0x18}{color 5}Recommencer le mini-jeu ?"
  },
  {
+  "n": 57,
+  "fr": "Ouiii ! Tu as réussi ! Je savais \nque tu en étais capable. ♪"
+ },
+ {
+  "n": 58,
+  "fr": "Bien, je me suis beaucoup amusé \naujourd'hui, donc je pense que je \nvais faire des choses dans mon \ncoin, maintenant."
+ },
+ {
+  "n": 59,
+  "fr": "Si tu as envie de faire une autre \nmanche, cela dit, tu sais où me \ntrouver."
+ },
+ {
+  "n": 60,
+  "fr": "Sur ce, bye bye ! ♪"
+ },
+ {
+  "n": 61,
+  "fr": "{color 0}Épisode [Le Kisequiz] terminé !"
+ },
+ {
   "n": 62,
   "fr": "{0x06}{color 5}Recette apprise : [{color 2}Sombre ragoût du chaos{color 5}]."
+ },
+ {
+  "n": 63,
+  "fr": "{color 5}Bravo ! Vous pouvez maintenant jouer en mode brutal."
+ },
+ {
+  "n": 64,
+  "fr": "{color 5}Vous pouvez sélectionner la difficulté après être entré \ndans la Porte du Soleil et avoir décidé de jouer ou non \nune autre manche."
  },
  {
   "n": 65,
@@ -56,16 +268,52 @@
   "fr": "[Quitter]"
  },
  {
+  "n": 68,
+  "fr": "{color 5}#0W―――――――――――――――――――――――――――\n\nChaque manche est composée de dix questions à choix multiples. Choisissez la \nbonne réponse pour chacune d'entre elles dans le temps imparti pour gagner.\n\nChoisir une mauvaise réponse ou dépasser le temps imparti pour une question \nassombrira l'un des cercles en haut de l'écran. Lorsque tous les trois cercles \ndeviennent gris, vous perdez la manche.\n\n―――――――――――――――――――――――――――#20W"
+ },
+ {
+  "n": 69,
+  "fr": "Aww. C'est vraiment dommage."
+ },
+ {
+  "n": 70,
+  "fr": "Bien, qu'aimerais-tu faire, \nà présent ? Prêt à réessayer ?"
+ },
+ {
   "n": 71,
   "fr": "{0x18}{color 5}Recommencer le mini-jeu ?"
  },
  {
+  "n": 72,
+  "fr": "Wow... Je ne m'attendais pas à ce \nque tu puisses t'en sortir, cette \nfois. Tu t'y connais VRAIMENT."
+ },
+ {
+  "n": 73,
+  "fr": "Bien, je me suis beaucoup amusé \naujourd'hui, donc je pense que je \nvais faire des choses dans mon \ncoin, maintenant."
+ },
+ {
+  "n": 74,
+  "fr": "Si tu as envie de faire une autre \nmanche, cela dit, tu sais où me \ntrouver."
+ },
+ {
+  "n": 75,
+  "fr": "Sur ce, bye bye ! ♪"
+ },
+ {
+  "n": 76,
+  "fr": "{color 0}Épisode [Le Kisequiz] terminé !"
+ },
+ {
+  "n": 77,
+  "fr": "{color 5}Reçu : {item item[745]}{color 5}."
+ },
+ {
   "n": 78,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": "{color 5}Bravo ! Vous pouvez maintenant jouer en mode fou."
  },
  {
   "n": 79,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": "{color 5}Vous pouvez sélectionner la difficulté après être entré \ndans la Porte du Soleil et avoir décidé de jouer ou non \nune autre manche."
  },
  {
   "n": 80,
@@ -80,44 +328,96 @@
   "fr": "[Quitter]"
  },
  {
+  "n": 83,
+  "fr": "{color 5}#0W―――――――――――――――――――――――――――\n\nChaque manche est composée de dix questions à choix multiples. Choisissez la \nbonne réponse pour chacune d'entre elles dans le temps imparti pour gagner.\n\nChoisir une mauvaise réponse ou dépasser le temps imparti pour une question \nassombrira l'un des cercles en haut de l'écran. Lorsque tous les trois cercles \ndeviennent gris, vous perdez la manche.\n\n―――――――――――――――――――――――――――#20W"
+ },
+ {
+  "n": 84,
+  "fr": "Aww. C'est vraiment dommage."
+ },
+ {
+  "n": 85,
+  "fr": "Bien, qu'aimerais-tu faire, \nà présent ? Prêt à réessayer ?"
+ },
+ {
   "n": 86,
   "fr": "{0x18}{color 5}Recommencer le mini-jeu ?"
  },
  {
+  "n": 87,
+  "fr": "Formidable ! Tu as réussi à \nvaincre le mode fou. Tu es fou. \nHa ha. ㈱"
+ },
+ {
+  "n": 88,
+  "fr": "Eh bien, c'est tout ce que j'ai. \nJe me suis vraiment amusé avec \ntoi, tu sais."
+ },
+ {
+  "n": 89,
+  "fr": "Oh, mais sens-toi libre de \nrepasser à tout moment. Je suis \ntoujours partant pour le quiz."
+ },
+ {
+  "n": 90,
+  "fr": "À la prochaine, chéri ! ♪"
+ },
+ {
   "n": 91,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": "{color 0}Épisode [Le Kisequiz] terminé !"
  },
  {
   "n": 92,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": "{color 5}Reçue : {item item[750]}{color 5}."
+ },
+ {
+  "n": 93,
+  "fr": "{color 5}[Rang 10] Reçu : {color 2}1 mira{color 5}."
+ },
+ {
+  "n": 94,
+  "fr": "{color 5}[Rang 9] Reçus : {color 2}10 miras{color 5}."
+ },
+ {
+  "n": 95,
+  "fr": "{color 5}[Rang 8] Reçus : {color 2}100 miras{color 5}."
  },
  {
   "n": 96,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": ".{color 5}[Rang 7] Reçus : {color 2}500 miras{color 5}."
  },
  {
   "n": 97,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": "{color 5}[Rang 6] Reçus : {color 2}1000 miras{color 5}."
  },
  {
   "n": 98,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": "{color 5}[Rang 5] Reçus : {color 2}2000 miras{color 5}."
  },
  {
   "n": 99,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": "{color 5}[Rang 4] Reçus : {color 2}3000 miras{color 5}."
  },
  {
   "n": 100,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": "{color 5}[Rang 3] Reçus : {color 2}4000 miras{color 5}."
  },
  {
   "n": 101,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": "{color 5}[Rang 2] Reçus : {color 2}5000 miras{color 5}."
  },
  {
   "n": 102,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": "{color 5}[Rang 1] Reçus : {color 2}10000 miras{color 5}."
+ },
+ {
+  "n": 103,
+  "fr": "{0x18}{color 5}Le casino -Jack, joueur invétéré-"
+ },
+ {
+  "n": 104,
+  "fr": "Commencer depuis le début"
+ },
+ {
+  "n": 105,
+  "fr": "Commencer depuis l'apparition de Jack"
  },
  {
   "n": 163,
@@ -145,7 +445,7 @@
  },
  {
   "n": 179,
-  "fr": "Reçus : {color 2}5000 miras{color 0}."
+  "fr": "{color 5}Reçus : {color 2}5000 miras{color 5}."
  },
  {
   "n": 196,
@@ -305,7 +605,7 @@
  },
  {
   "n": 251,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": "."
  },
  {
   "n": 255,
@@ -361,7 +661,7 @@
  },
  {
   "n": 280,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}"
  },
  {
   "n": 281,
@@ -396,12 +696,16 @@
   "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
  },
  {
+  "n": 314,
+  "fr": "R"
+ },
+ {
   "n": 315,
   "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
  },
  {
   "n": 316,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": "."
  },
  {
   "n": 317,
@@ -453,6 +757,6 @@
  },
  {
   "n": 349,
-  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}."
+  "fr": "{color 5}Ries a remis le {item item[527]} à Kevin{color 5}"
  }
 ]

@@ -1,0 +1,867 @@
+[
+ {
+  "n": "0x20",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x21",
+  "type": "chasse",
+  "fr": "6"
+ },
+ {
+  "n": "0x22",
+  "type": "chasse",
+  "fr": "7"
+ },
+ {
+  "n": "0x23",
+  "type": "chasse",
+  "fr": "11"
+ },
+ {
+  "n": "0x24",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x25",
+  "type": "chasse",
+  "fr": "15"
+ },
+ {
+  "n": "0x26",
+  "type": "chasse",
+  "fr": "13"
+ },
+ {
+  "n": "0x27",
+  "type": "chasse",
+  "fr": "4"
+ },
+ {
+  "n": "0x28",
+  "type": "chasse",
+  "fr": "6"
+ },
+ {
+  "n": "0x29",
+  "type": "chasse",
+  "fr": "6"
+ },
+ {
+  "n": "0x2A",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x2B",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x2C",
+  "type": "chasse",
+  "fr": "5"
+ },
+ {
+  "n": "0x2D",
+  "type": "chasse",
+  "fr": "7"
+ },
+ {
+  "n": "0x2E",
+  "type": "chasse",
+  "fr": "4"
+ },
+ {
+  "n": "0x2F",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x30",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0x31",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x32",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x33",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x34",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x35",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x36",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x37",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x38",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x39",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x3A",
+  "type": "chasse",
+  "fr": "5"
+ },
+ {
+  "n": "0x3B",
+  "type": "chasse",
+  "fr": "5"
+ },
+ {
+  "n": "0x3C",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x3D",
+  "type": "chasse",
+  "fr": "11"
+ },
+ {
+  "n": "0x3E",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x3F",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0x40",
+  "type": "chasse",
+  "fr": "15"
+ },
+ {
+  "n": "0x41",
+  "type": "chasse",
+  "fr": "13"
+ },
+ {
+  "n": "0x42",
+  "type": "chasse",
+  "fr": "11"
+ },
+ {
+  "n": "0x43",
+  "type": "chasse",
+  "fr": "13"
+ },
+ {
+  "n": "0x44",
+  "type": "chasse",
+  "fr": "13"
+ },
+ {
+  "n": "0x45",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x46",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x47",
+  "type": "chasse",
+  "fr": "13"
+ },
+ {
+  "n": "0x48",
+  "type": "chasse",
+  "fr": "13"
+ },
+ {
+  "n": "0x49",
+  "type": "chasse",
+  "fr": "5"
+ },
+ {
+  "n": "0x4A",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0x4B",
+  "type": "chasse",
+  "fr": "11"
+ },
+ {
+  "n": "0x4C",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x4D",
+  "type": "chasse",
+  "fr": "14"
+ },
+ {
+  "n": "0x4E",
+  "type": "chasse",
+  "fr": "12"
+ },
+ {
+  "n": "0x4F",
+  "type": "chasse",
+  "fr": "12"
+ },
+ {
+  "n": "0x50",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x51",
+  "type": "chasse",
+  "fr": "13"
+ },
+ {
+  "n": "0x52",
+  "type": "chasse",
+  "fr": "12"
+ },
+ {
+  "n": "0x53",
+  "type": "chasse",
+  "fr": "11"
+ },
+ {
+  "n": "0x54",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x55",
+  "type": "chasse",
+  "fr": "12"
+ },
+ {
+  "n": "0x56",
+  "type": "chasse",
+  "fr": "12"
+ },
+ {
+  "n": "0x57",
+  "type": "chasse",
+  "fr": "13"
+ },
+ {
+  "n": "0x58",
+  "type": "chasse",
+  "fr": "11"
+ },
+ {
+  "n": "0x59",
+  "type": "chasse",
+  "fr": "11"
+ },
+ {
+  "n": "0x5A",
+  "type": "chasse",
+  "fr": "11"
+ },
+ {
+  "n": "0x5B",
+  "type": "chasse",
+  "fr": "6"
+ },
+ {
+  "n": "0x5C",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x5D",
+  "type": "chasse",
+  "fr": "6"
+ },
+ {
+  "n": "0x5E",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x5F",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x60",
+  "type": "chasse",
+  "fr": "6"
+ },
+ {
+  "n": "0x61",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0x62",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x63",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0x64",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x65",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x66",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x67",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x68",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x69",
+  "type": "chasse",
+  "fr": "5"
+ },
+ {
+  "n": "0x6A",
+  "type": "chasse",
+  "fr": "6"
+ },
+ {
+  "n": "0x6B",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0x6C",
+  "type": "chasse",
+  "fr": "5"
+ },
+ {
+  "n": "0x6D",
+  "type": "chasse",
+  "fr": "15"
+ },
+ {
+  "n": "0x6E",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x6F",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0x70",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x71",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x72",
+  "type": "chasse",
+  "fr": "7"
+ },
+ {
+  "n": "0x73",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x74",
+  "type": "chasse",
+  "fr": "7"
+ },
+ {
+  "n": "0x75",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0x76",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0x77",
+  "type": "chasse",
+  "fr": "13"
+ },
+ {
+  "n": "0x78",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0x79",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0x7A",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0x7B",
+  "type": "chasse",
+  "fr": "7"
+ },
+ {
+  "n": "0x7C",
+  "type": "chasse",
+  "fr": "4"
+ },
+ {
+  "n": "0x7D",
+  "type": "chasse",
+  "fr": "7"
+ },
+ {
+  "n": "0x7E",
+  "type": "chasse",
+  "fr": "11"
+ },
+ {
+  "n": "0x7F",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x80",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x81",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x82",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x83",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x84",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x85",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x86",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x87",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x88",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x89",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x8A",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x8B",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x8C",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x8D",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x8E",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x8F",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x90",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x91",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x92",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x93",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x94",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x95",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x96",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x97",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x98",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x99",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x9A",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x9B",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x9C",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x9D",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x9E",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0x9F",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0xA0",
+  "type": "chasse",
+  "fr": "12"
+ },
+ {
+  "n": "0xA1",
+  "type": "chasse",
+  "fr": "12"
+ },
+ {
+  "n": "0xA2",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0xA3",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0xA4",
+  "type": "chasse",
+  "fr": "12"
+ },
+ {
+  "n": "0xA5",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0xA6",
+  "type": "chasse",
+  "fr": "13"
+ },
+ {
+  "n": "0xA7",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0xA8",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0xA9",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0xAA",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0xAB",
+  "type": "chasse",
+  "fr": "7"
+ },
+ {
+  "n": "0xAC",
+  "type": "chasse",
+  "fr": "7"
+ },
+ {
+  "n": "0xAD",
+  "type": "chasse",
+  "fr": "12"
+ },
+ {
+  "n": "0xAE",
+  "type": "chasse",
+  "fr": "12"
+ },
+ {
+  "n": "0xAF",
+  "type": "chasse",
+  "fr": "12"
+ },
+ {
+  "n": "0xB0",
+  "type": "chasse",
+  "fr": "12"
+ },
+ {
+  "n": "0xB1",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0xB2",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0xB3",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0xB4",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0xB5",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0xB6",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0xB7",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0xB8",
+  "type": "chasse",
+  "fr": "8"
+ },
+ {
+  "n": "0xB9",
+  "type": "chasse",
+  "fr": "6"
+ },
+ {
+  "n": "0xBA",
+  "type": "chasse",
+  "fr": "6"
+ },
+ {
+  "n": "0xBB",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0xBC",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0xBD",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0xBE",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0xBF",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0xC0",
+  "type": "chasse",
+  "fr": "14"
+ },
+ {
+  "n": "0xC1",
+  "type": "chasse",
+  "fr": "15"
+ },
+ {
+  "n": "0xC2",
+  "type": "chasse",
+  "fr": "11"
+ },
+ {
+  "n": "0xC3",
+  "type": "chasse",
+  "fr": "12"
+ },
+ {
+  "n": "0xC4",
+  "type": "chasse",
+  "fr": "7"
+ },
+ {
+  "n": "0xC5",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0xC6",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0xC7",
+  "type": "chasse",
+  "fr": "14"
+ },
+ {
+  "n": "0xC8",
+  "type": "chasse",
+  "fr": "5"
+ },
+ {
+  "n": "0xC9",
+  "type": "chasse",
+  "fr": "9"
+ },
+ {
+  "n": "0xCA",
+  "type": "chasse",
+  "fr": "10"
+ },
+ {
+  "n": "0xCB",
+  "type": "chasse",
+  "fr": "1"
+ },
+ {
+  "n": "0xCC",
+  "type": "chasse",
+  "fr": "9"
+ }
+]

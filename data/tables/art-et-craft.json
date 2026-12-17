@@ -687,7 +687,7 @@
  {
   "cle": "104",
   "type": "description",
-  "fr": "Tous - Absorption de PE\nTranfère des PE au lanceur de l'art. Affecte tous les ennemis actifs."
+  "fr": "Tous - Absorption de PE\nTransfère des PE au lanceur de l'art. Affecte tous les ennemis actifs."
  },
  {
   "cle": "105",
@@ -1282,7 +1282,7 @@
  {
   "cle": "208",
   "type": "description",
-  "fr": "Technique - Zone (P) - Attaque\nAttaque démente dègageant un brasier et faisant reculer les cibles."
+  "fr": "Technique - Zone (P) - Attaque\nAttaque démente dégageant un brasier et faisant reculer les cibles."
  },
  {
   "cle": "209",
@@ -1342,7 +1342,7 @@
  {
   "cle": "218",
   "type": "description",
-  "fr": "Technique - Zone (M) - Guéris les alterations d'état - Soin placé\nCartouche omnithérapeutique restaurant les alliés de 3500PV."
+  "fr": "Technique - Zone (M) - Guérit les altérations d'état - Soin placé\nCartouche omnithérapeutique restaurant les alliés de 3500PV."
  },
  {
   "cle": "222",
